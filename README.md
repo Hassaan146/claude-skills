@@ -111,3 +111,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **requesting-code-review** — Use when completing tasks, implementing major features, or before merging to verify work meets requirements _(from obra/superpowers)_
 - **verification-before-completion** — Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming _(from obra/superpowers)_
 - **dispatching-parallel-agents** — Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies _(from obra/superpowers)_
+- **algorithmic-art** — Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code _(from anthropics/skills)_
