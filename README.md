@@ -125,3 +125,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **api-design-reviewer** — "Comprehensive REST API design review with automated linting, breaking-change detection, and design scorecards. Catches inconsistent conventions, miss _(from alirezarezvani/claude-skills)_
 - **browser-automation** — "Use when the user asks to automate browser tasks, scrape websites, fill forms, capture screenshots, extract structured data from web pages, or build  _(from alirezarezvani/claude-skills)_
 - **ci-cd-pipeline-builder** — "Generate pragmatic CI/CD pipelines from detected project stack signals — fast baseline generation, repeatable checks, environment-aware deployment  _(from alirezarezvani/claude-skills)_
+- **ab-test-setup** — When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions "A/B test," "split test," "experiment," " _(from alirezarezvani/claude-skills)_
