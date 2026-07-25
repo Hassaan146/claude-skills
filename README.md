@@ -108,3 +108,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **systematic-debugging** — Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes _(from obra/superpowers)_
 - **writing-plans** — Use when you have a spec or requirements for a multi-step task, before touching code _(from obra/superpowers)_
 - **executing-plans** — Use when you have a written implementation plan to execute in a separate session with review checkpoints _(from obra/superpowers)_
+- **requesting-code-review** — Use when completing tasks, implementing major features, or before merging to verify work meets requirements _(from obra/superpowers)_
