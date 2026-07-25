@@ -102,3 +102,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **youtube-downloader** — Download YouTube videos with customizable quality and format options. Use this skill when the user asks to download, save, or grab YouTube videos. Supports various qualit
 - **vibe-coding-rules.md** — Full vibe-coding production-readiness rules (from ai-app-survival-kit)
 - **token-optimization.md** — Token optimization skill (from ai-app-survival-kit)
+- **full-checklist.md** — Skills reference: the complete 31-area checklist (from ai-app-survival-kit)
