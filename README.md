@@ -45,3 +45,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **developer-growth-analysis** — Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and areas for improvement, curates relevant learning resources from HackerNew
 - **devops** — Use when the user needs to deploy, operate, secure, or scale running infrastructure — cloud
 - **difficult-conversation-prep** — Prepare for tough conversations with a script, talking points, and responses to likely pushback. Use this skill when the user says "difficult conversation", "tough conver
+- **distinctive-frontend** — "Create visually distinctive, high-impact frontend interfaces that avoid generic 'AI slop' aesthetics (Inter/Roboto fonts, purple gradients, minimal animations). Applies 
