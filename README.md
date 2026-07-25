@@ -46,3 +46,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **devops** — Use when the user needs to deploy, operate, secure, or scale running infrastructure — cloud
 - **difficult-conversation-prep** — Prepare for tough conversations with a script, talking points, and responses to likely pushback. Use this skill when the user says "difficult conversation", "tough conver
 - **distinctive-frontend** — "Create visually distinctive, high-impact frontend interfaces that avoid generic 'AI slop' aesthetics (Inter/Roboto fonts, purple gradients, minimal animations). Applies 
+- **docx** — "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention o
