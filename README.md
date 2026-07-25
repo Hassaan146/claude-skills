@@ -1,0 +1,25 @@
+# Claude Skills — Hassaan's Complete Collection
+
+Every skill lives directly at the root of this repo — one folder per
+skill (plus a few standalone `.md` skill files). No nesting.
+
+## Install everything with one command
+
+Paste this and every skill lands in your laptop's Claude skills folder
+(`~/.claude/skills`). Start a new Claude Code session afterwards and all
+of them are available.
+
+**Windows (PowerShell):**
+
+```powershell
+git clone https://github.com/Hassaan146/claude-skills.git; New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null; Get-ChildItem claude-skills -Exclude README.md | Copy-Item -Recurse -Force -Destination "$env:USERPROFILE\.claude\skills\"
+```
+
+**macOS / Linux:**
+
+```bash
+git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/skills && cp -r claude-skills/*/ ~/.claude/skills/ && cp claude-skills/*.md ~/.claude/skills/ && rm -f ~/.claude/skills/README.md
+```
+
+## Skills in this collection
+
