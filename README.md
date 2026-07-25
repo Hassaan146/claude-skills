@@ -128,3 +128,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **ab-test-setup** — When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions "A/B test," "split test," "experiment," " _(from alirezarezvani/claude-skills)_
 - **app-store-optimization** — App Store Optimization (ASO) toolkit for researching keywords, analyzing competitor rankings, generating metadata suggestions, and improving app visib _(from alirezarezvani/claude-skills)_
 - **ad-creative** — "When the user needs to generate, iterate, or scale ad creative for paid advertising. Use when they say 'write ad copy,' 'generate headlines,' 'create _(from alirezarezvani/claude-skills)_
+- **board-deck-builder** — "Assembles comprehensive board and investor update decks by pulling perspectives from all C-suite roles. Use when preparing board meetings, investor u _(from alirezarezvani/claude-skills)_
