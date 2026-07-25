@@ -23,3 +23,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 
 ## Skills in this collection
 
+- **animated-website** — Turn any video into a luxury scroll-animated website with parallax effects
