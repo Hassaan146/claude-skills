@@ -101,3 +101,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **xlsx** — "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm
 - **youtube-downloader** — Download YouTube videos with customizable quality and format options. Use this skill when the user asks to download, save, or grab YouTube videos. Supports various qualit
 - **vibe-coding-rules.md** — Full vibe-coding production-readiness rules (from ai-app-survival-kit)
+- **token-optimization.md** — Token optimization skill (from ai-app-survival-kit)
