@@ -42,3 +42,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **customize** — Show how to customize these skills to your specific use case. Use this skill when the user says "customize", "customize my skills", "how do I edit skills", "make these mi
 - **data-analysis** — Use when the user needs to design, run, or audit product or GTM analytics — metric hierarchies and north stars, funnels, cohort retention, churn, pipeline velocity, for
 - **design** — Use when a non-designer needs to audit a UI, generate a design spec (spacing, type scale, color tokens, grids), or build brand foundations (logo systems, palette and type
+- **developer-growth-analysis** — Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and areas for improvement, curates relevant learning resources from HackerNew
