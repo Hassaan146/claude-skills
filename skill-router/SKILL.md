@@ -78,6 +78,25 @@ tool, in order, each phase feeding the next.
 
 `route: [caveman] quick-research → visual-page-builder`
 
+## Step 6 — HARD CONTRACT: announced = invoked
+
+The route line is a promise. Every skill named in it MUST actually be
+invoked with the Skill tool — caveman included — before the final answer
+is written. Never merely mention or "apply the spirit of" a skill:
+
+1. After announcing, call the Skill tool for EACH routed skill, in
+   order. Wait for each to load; follow its loaded instructions for the
+   corresponding part of the work.
+2. The final answer must be produced AFTER all invocations, using what
+   they loaded.
+3. Close every routed reply with a one-line receipt confirming real
+   usage: `used: caveman ✓ quick-research ✓ visual-page-builder ✓`
+4. If a skill fails to invoke, mark it `✗` in the receipt and continue —
+   never silently drop it from the receipt.
+5. A route line without matching Skill-tool calls is a broken route —
+   if you notice instructions were skipped, invoke the missing skills
+   and redo the affected part before delivering.
+
 ## Examples
 
 - "Make a frontend page for my product" →
