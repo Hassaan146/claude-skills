@@ -29,3 +29,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **budget-dashboard** — Generate an interactive financial dashboard as a self-contained HTML file with Apple Swiss design. Includes sliders to adjust income and expenses in real-time, donut char
 - **build-for-maintenance** — "Prevents post-deployment failures by fixing their root cause during the build, not after launch. Use whenever scaffolding, building, or reviewing an app, API, or backend
 - **canvas-design** — Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or 
+- **caveman** — Ultra-compressed communication mode. Cuts token usage ~75% by speaking like caveman
