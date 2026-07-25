@@ -123,3 +123,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **claude-api** — Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migratio _(from anthropics/skills)_
 - **a11y-audit** — "Accessibility audit skill for scanning, fixing, and verifying WCAG 2.2 Level A and AA compliance across React, Next.js, Vue, Angular, Svelte, and pla _(from alirezarezvani/claude-skills)_
 - **api-design-reviewer** — "Comprehensive REST API design review with automated linting, breaking-change detection, and design scorecards. Catches inconsistent conventions, miss _(from alirezarezvani/claude-skills)_
+- **browser-automation** — "Use when the user asks to automate browser tasks, scrape websites, fill forms, capture screenshots, extract structured data from web pages, or build  _(from alirezarezvani/claude-skills)_
