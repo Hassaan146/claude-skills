@@ -113,3 +113,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **dispatching-parallel-agents** — Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies _(from obra/superpowers)_
 - **algorithmic-art** — Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code _(from anthropics/skills)_
 - **doc-coauthoring** — Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, deci _(from anthropics/skills)_
+- **skill-router** — Automatic skill dispatcher: reads the prompt, selects every applicable skill (one or many), runs them in order; token-optimization + caveman on by default _(custom, built for this collection)_
