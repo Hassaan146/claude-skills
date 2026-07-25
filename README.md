@@ -100,7 +100,7 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **workflow-visualizer** — Map any system or workflow as a beautiful interactive HTML diagram
 - **xlsx** — "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm
 - **youtube-downloader** — Download YouTube videos with customizable quality and format options. Use this skill when the user asks to download, save, or grab YouTube videos. Supports various qualit
-- **token-optimization.md** — Token optimization skill (from ai-app-survival-kit)
+- **token-optimization** — Token-optimization mode: compressed output, ~75% fewer tokens, full technical accuracy _(from ai-app-survival-kit)_
 - **brainstorming** — "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user inten _(from obra/superpowers)_
 - **test-driven-development** — Use when implementing any feature or bugfix, before writing implementation code _(from obra/superpowers)_
 - **systematic-debugging** — Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes _(from obra/superpowers)_
