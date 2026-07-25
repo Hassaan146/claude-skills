@@ -105,3 +105,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **full-checklist.md** — Skills reference: the complete 31-area checklist (from ai-app-survival-kit)
 - **brainstorming** — "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user inten _(from obra/superpowers)_
 - **test-driven-development** — Use when implementing any feature or bugfix, before writing implementation code _(from obra/superpowers)_
+- **systematic-debugging** — Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes _(from obra/superpowers)_
