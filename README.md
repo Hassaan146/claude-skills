@@ -129,3 +129,340 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **app-store-optimization** — App Store Optimization (ASO) toolkit for researching keywords, analyzing competitor rankings, generating metadata suggestions, and improving app visib _(from alirezarezvani/claude-skills)_
 - **ad-creative** — "When the user needs to generate, iterate, or scale ad creative for paid advertising. Use when they say 'write ad copy,' 'generate headlines,' 'create _(from alirezarezvani/claude-skills)_
 - **board-deck-builder** — "Assembles comprehensive board and investor update decks by pulling perspectives from all C-suite roles. Use when preparing board meetings, investor u _(from alirezarezvani/claude-skills)_
+
+### Bulk import — alirezarezvani/claude-skills
+
+- **business-growth-skills** — "Router/index for the 4 business & growth skills bundled in this plugin: customer-success-manager (health scoring, churn risk, expansion), s
+- **contract-and-proposal-writer** — "Generate professional, jurisdiction-aware business documents: freelance contracts, project proposals, SOWs, NDAs, and MSAs. Structured Mark
+- **customer-success-manager** — Monitors customer health, predicts churn risk, and identifies expansion opportunities using weighted scoring models for SaaS customer succes
+- **revenue-operations** — Analyzes sales pipeline health, revenue forecasting accuracy, and go-to-market efficiency metrics for SaaS revenue optimization. Use when an
+- **sales-engineer** — Analyzes RFP/RFI responses for coverage gaps, builds competitive feature comparison matrices, and plans proof-of-concept (POC) engagements f
+- **business-operations-skills** — Use when running, diagnosing, or designing internal business operations — process documentation, vendor SLAs, capacity planning, internal 
+- **capacity-planner** — "Use when an ops leader (Director of CX, Head of Support, VP Ops, Head of BizOps, Head of IT ops, Head of Finance ops) is sizing ops capacit
+- **knowledge-ops** — Use when a Head of Ops, Knowledge Manager, or TPM-Internal needs to author, validate, or clean up company SOPs and internal runbooks (procur
+- **process-mapper** — Use when a BizOps lead, COO, or process-improvement owner needs to document an end-to-end business process (procurement, employee onboarding
+- **procurement-optimizer** — Use when running an annual SaaS audit, doing category-level spend review, or rationalizing the supplier base — when the user needs a spend
+- **vendor-management** — Use when reviewing, scoring, or auditing third-party SaaS / vendor relationships — running a vendor scorecard with industry tuning, tracki
+- **arquiteto-de-empresa** — "Company Architect: builds a business from scratch as an OKF (Open Knowledge Format) bundle — a tree of version-controllable .md files wit
+- **boardroom** — "/cs:boardroom <brief> — 6-phase multi-role deliberation across the C-suite with Phase 2 isolation, critic pre-screen, and synthesis. Outp
+- **brief** — "/cs:brief <topic> — Generate a one-page strategy brief from an office-hours intake. First step in the strategic sprint pipeline. Use when
+- **c-level-agents** — "Founder-mode executive team. 13 cs-* C-suite agents (CFO, CMO, CRO, CPO, COO, CHRO, CISO, GC, CDO, CAIO, CCO, VPE, Chief of Staff) and 21 /
+- **caio-review** — "/cs:caio-review <plan> — Eval-demanding Chief AI Officer interrogation of any plan that involves AI: model selection, risk classification
+- **cco-review** — "/cs:cco-review <plan> — Retention-obsessed Chief Customer Officer interrogation of any plan that touches customer retention, segmentation
+- **cdo-review** — "/cs:cdo-review <plan> — Decision-driven Chief Data Officer interrogation of any plan that touches training data, data architecture, data 
+- **cfo-review** — "/cs:cfo-review <plan> — Numerate-skeptic interrogation of any plan that touches money. Unit economics, runway, dilution, capital allocati
+- **ciso-review** — "/cs:ciso-review <plan> — Risk-paranoid interrogation of any plan that touches data, compliance, or production access. Use when launching 
+- **cmo-review** — "/cs:cmo-review <plan> — Narrative-first interrogation of positioning, ICP, message house, and channel mix. Use when launching a campaign 
+- **cpo-review** — "/cs:cpo-review <plan> — JTBD-driven interrogation of product roadmap, PMF signal, and portfolio focus. Use when committing a quarter's ro
+- **cro-review** — "/cs:cro-review <plan> — Pipeline-paranoid interrogation of revenue, win rate, NRR, and ramp time. Use when the forecast misses pipeline c
+- **cross-eval** — "/cs:cross-eval <memo> — Multi-model consensus on a board memo or strategy brief. Claude + Codex + Gemini cross-review with graceful degra
+- **cto-review** — "/cs:cto-review <plan> — Architecture and scaling interrogation. Tech debt, scaling cliffs, team scaling, build-vs-buy. Use when committin
+- **decide** — "/cs:decide <memo> — Log a decision to two-layer memory via decision-logger. Approved memo becomes durable; raw transcripts kept for refer
+- **execute** — "/cs:execute <decision> — Generate a 90-day execution plan with weekly milestones, DRIs, and check-in cadence from an approved decision. U
+- **founder-mode** — "/cs:founder-mode <question> — Auto-routes any founder question to the right C-role advisor or to /cs:boardroom for multi-role topics. The
+- **freeze** — "/cs:freeze <decision> <days> — Lock a strategic decision for a cooldown period to prevent impulse reversal. Mirrors gstack's safety primi
+- **gc-review** — "/cs:gc-review <plan> — General Counsel interrogation of contracts, IP, regulatory, term sheets, and employment-law surface. Use when revi
+- **office-hours** — "/cs:office-hours <topic> — YC-style 6-question founder interrogation before any advice. Forces clarity on problem, customer, distribution
+- **onboard** — "/cs:onboard — Founder interview that populates ~/.claude/company-context.md using the canonical 7-dimension cs-onboard schema. The first 
+- **post-mortem** — "/cs:post-mortem <decision> — Honest retrospective on an executed decision, scored against original assumptions and dissent. Closes the st
+- **vpe-review** — "/cs:vpe-review <plan> — Throughput-first VP of Engineering interrogation of any plan that touches delivery, eng hiring, team structure, o
+- **chief-ai-officer-advisor** — "Chief AI Officer advisory for startups: model build-vs-buy decisions (API vs fine-tune vs in-house), AI risk classification under EU AI Act
+- **chief-customer-officer-advisor** — "Chief Customer Officer advisory for startups: retention decomposition (gross retention vs NRR honesty, churn root-cause taxonomy), customer
+- **chief-data-officer-advisor** — "Chief Data Officer advisory for startups: AI training data rights and consent provenance, data product strategy (warehouse vs lakehouse vs 
+- **board-prep** — "Board meeting preparation for the adversarial scenario, not the friendly one. Forces numbers-cold mastery, anticipates hard questions, buil
+- **challenge** — "Pre-mortem plan analysis. Imagine the plan failed 12 months from now and work backwards to find the weaknesses. Surfaces assumptions, depen
+- **executive-mentor** — "Adversarial thinking partner for founders and executives. Stress-tests plans, prepares for brutal board meetings, dissects decisions with n
+- **hard-call** — "/em:hard-call — Framework for decisions with no good options. Use when every option is painful and a structured 10/10/10 + regret-minimiz
+- **postmortem** — "/em:postmortem — Honest analysis of what went wrong. Use after a failed launch, missed quarter, or bad hire to run a blameless 5-Whys ret
+- **stress-test** — "/em:stress-test — Business assumption stress testing. Use before betting on a plan whose core assumptions are unvalidated — e.g. stress
+- **general-counsel-advisor** — "General Counsel advisory for startups: contract review (MSA, SaaS, NDA, DPA, employment), IP strategy, term sheet decoding, and regulatory 
+- **agent-protocol** — "Inter-agent communication protocol for C-suite agent teams. Defines invocation syntax, loop prevention, isolation rules, and response forma
+- **board-meeting** — "Multi-agent board meeting protocol for strategic decisions. Runs a structured 6-phase deliberation: context loading, independent C-suite co
+- **c-level-skills** — "Index and router for the C-level advisory bundle: 33 skills covering 14 C-suite roles, orchestration, cross-cutting capabilities, and cultu
+- **ceo-advisor** — "Executive leadership guidance for strategic decision-making, organizational development, and stakeholder management. Use when planning stra
+- **cfo-advisor** — "Financial leadership for startups and scaling companies. Financial modeling, unit economics, fundraising strategy, cash management, and boa
+- **change-management** — "Framework for rolling out organizational changes without chaos. Covers the ADKAR model adapted for startups, communication templates, resis
+- **chief-of-staff** — "C-suite orchestration layer. Routes founder questions to the right advisor role(s), triggers multi-role board meetings for complex decision
+- **chro-advisor** — "People leadership for scaling companies. Hiring strategy, compensation design, org structure, culture, and retention. Use when building hir
+- **ciso-advisor** — "Security leadership for growth-stage companies. Risk quantification in dollars, compliance roadmap (SOC 2/ISO 27001/HIPAA/GDPR), security a
+- **cmo-advisor** — "Marketing leadership for scaling companies. Brand positioning, growth model design, marketing budget allocation, and marketing org design. 
+- **company-os** — "The meta-framework for how a company runs — the connective tissue between all C-suite roles. Covers operating system selection (EOS, Scal
+- **competitive-intel** — "Systematic competitor tracking that feeds CMO positioning, CRO battlecards, and CPO roadmap decisions. Use when analyzing competitors, buil
+- **context-engine** — "Loads and manages company context for all C-suite advisor skills. Reads ~/.claude/company-context.md, detects stale context (>90 days), enr
+- **coo-advisor** — "Operations leadership for scaling companies. Process design, OKR execution, operational cadence, and scaling playbooks. Use when designing 
+- **cpo-advisor** — "Product leadership for scaling companies. Product vision, portfolio strategy, product-market fit, and product org design. Use when setting 
+- **cro-advisor** — "Revenue leadership for B2B SaaS companies. Revenue forecasting, sales model design, pricing strategy, net revenue retention, and sales team
+- **cs-onboard** — "Founder onboarding interview that captures company context across 7 dimensions. Invoke with /cs:setup for initial interview or /cs:update f
+- **cto-advisor** — "Technical leadership guidance for engineering teams, architecture decisions, and technology strategy. Use when assessing technical debt, sc
+- **culture-architect** — "Build, measure, and evolve company culture as operational behavior — not wall posters. Covers mission/vision/values workshops, values-to-
+- **decision-logger** — "Two-layer memory architecture for board meeting decisions. Manages raw transcripts (Layer 1) and approved decisions (Layer 2). Use when log
+- **founder-coach** — "Personal leadership development for founders and first-time CEOs. Covers founder archetype identification, delegation frameworks, energy ma
+- **internal-narrative** — "Build and maintain one coherent company story across all audiences — employees, investors, customers, candidates, and partners. Detects n
+- **intl-expansion** — "International market expansion strategy. Market selection, entry modes, localization, regulatory compliance, and go-to-market by region. Us
+- **ma-playbook** — "M&A strategy for acquiring companies or being acquired. Due diligence, valuation, integration, and deal structure. Use when evaluating acqu
+- **org-health-diagnostic** — "Cross-functional organizational health check combining signals from all C-suite roles. Scores 8 dimensions on a traffic-light scale with dr
+- **scenario-war-room** — "Cross-functional what-if modeling for cascading multi-variable scenarios. Unlike single-assumption stress testing, this models compound adv
+- **strategic-alignment** — "Cascades strategy from boardroom to individual contributor. Detects and fixes misalignment between company goals and team execution. Covers
+- **vpe-advisor** — "VP of Engineering advisory for startups: delivery throughput (DORA 4 metrics + bottleneck identification), engineering hiring funnel (sourc
+- **channel-economics** — "Use when reviewing or rebalancing direct vs. partner-led channel economics — computing fully-loaded cost-to-serve per channel, channel RO
+- **commercial-forecaster** — "Use when building a quarterly bookings forecast, ARR projection, pipeline forecast, NRR projection, or commit/best-case/pipe-only board num
+- **commercial-policy** — "Use when designing or revising a company's commercial policy — the rules of engagement governing discounts off list price, approver thres
+- **commercial-skills** — Use when reviewing, approving, or designing commercial motion — pricing models, deal review, discount approval, partnership economics, cha
+- **deal-desk** — Use when reviewing a specific inbound deal before close — when sales has asked for a discount that exceeds AE authority, when the customer
+- **partnerships-architect** — "Use when a startup is approached by a prospective partner and someone has to decide should we sign this partner, at what partner tier (refe
+- **pricing-strategist** — "Use when designing or revisiting product pricing — selecting a pricing model (subscription seat-based, usage-based, value-based, freemium
+- **rfp-responder** — "Use when an RFP, RFI, RFQ, security questionnaire, vendor questionnaire, or proposal request arrives and the team needs a structured respon
+- **ai-act-readiness** — "/cs:ai-act-readiness <system> — EU AI Act 6-question forcing interrogation. Use during AI-system intake, before EU deployment, or during 
+- **aims-audit** — "/cs:aims-audit <scope> — ISO/IEC 42001 AIMS internal-audit 6-question forcing interrogation. Use before certification stage 1, before ann
+- **compliance-os** — "Compliance OS — meta-orchestrator that lets compliance teams CONFIGURE which frameworks apply, COMPUTE cross-framework control overlap, S
+- **compliance-readiness** — "/cs:compliance-readiness <program> — Multi-framework compliance officer 6-question forcing interrogation of any compliance program. Use b
+- **fda-qsr-audit-prep** — "/cs:fda-qsr-audit-prep <scope> — FDA 21 CFR 820 (QSR / QMSR) audit 6-question forcing interrogation. Post-Feb 2026 substantially harmoniz
+- **gdpr-audit-prep** — "/cs:gdpr-audit-prep <scope> — GDPR audit 6-question Article-cited forcing interrogation. Use before annual internal GDPR review, post-bre
+- **iso13485-audit-prep** — "/cs:iso13485-audit-prep <scope> — ISO 13485 QMS audit 6-question forcing interrogation. Design controls + CAPA + post-market focused. Use
+- **iso27001-audit-prep** — "/cs:iso27001-audit-prep <scope> — ISO 27001 ISMS audit readiness 6-question forcing interrogation. Use before annual Clause 9.2 internal 
+- **soc2-audit-prep** — "/cs:soc2-audit-prep <scope> — SOC 2 Type II readiness 6-question forcing interrogation. Observation-period focused. Use before Type II ob
+- **google-workspace-cli** — "Google Workspace administration via the gws CLI (github.com/googleworkspace/cli). Install, authenticate, and automate Gmail, Drive, Sheets,
+- **browserstack** — Run tests on BrowserStack. Use when user mentions "browserstack",
+- **coverage** — Analyze test coverage gaps. Use when user says "test coverage",
+- **fix** — Fix failing or flaky Playwright tests. Use when user says "fix test",
+- **generate** — Generate Playwright tests. Use when user says "write tests", "generate tests",
+- **init** — Set up Playwright in a project. Use when user says "set up playwright",
+- **migrate** — Migrate from Cypress or Selenium to Playwright. Use when user mentions
+- **pw** — "Production-grade Playwright testing toolkit. Use when the user mentions Playwright tests, end-to-end testing, browser automation, fixing fl
+- **report** — Generate test report. Use when user says "test report", "results summary",
+- **review** — Review Playwright tests for quality. Use when user says "review tests",
+- **testrail** — Sync tests with TestRail. Use when user mentions "testrail", "test management",
+- **extract** — "Turn a proven pattern or debugging solution into a standalone reusable skill with SKILL.md, reference docs, and examples. Use when the user
+- **memory-review** — "Analyze auto-memory for promotion candidates, stale entries, consolidation opportunities, and health metrics. Use when the user runs /si:me
+- **memory-status** — "Memory health dashboard showing line counts, topic files, capacity, stale entries, and recommendations. Use when the user runs /si:memory-s
+- **promote** — "Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Use when the user runs /si
+- **remember** — "Explicitly save important knowledge to auto-memory with timestamp and context. Use when a discovery is too important to rely on auto-captur
+- **self-improving-agent** — "Curate Claude Code's auto-memory into durable project knowledge. Analyze MEMORY.md for patterns, promote proven learnings to CLAUDE.md and 
+- **adversarial-reviewer** — "Adversarial code review that breaks the self-review monoculture. Use when you want a genuinely critical review of recent changes, before me
+- **ai-security** — "Use when assessing AI/ML systems for prompt injection, jailbreak vulnerabilities, model inversion risk, data poisoning exposure, or agent t
+- **aws-solution-architect** — Design AWS architectures for startups using serverless patterns and IaC templates. Use when asked to design serverless architecture, create 
+- **azure-cloud-architect** — "Design Azure architectures for startups and enterprises. Use when asked to design Azure infrastructure, create Bicep/ARM templates, optimiz
+- **cloud-security** — "Use when assessing cloud infrastructure for security misconfigurations, IAM privilege escalation paths, S3 public exposure, open security g
+- **code-reviewer** — Code review automation for TypeScript, JavaScript, Python, Go, Swift, Kotlin, C#, .NET, Java, C, C++, Rust, Ruby, PHP, and Dart/Flutter. Ana
+- **email-template-builder** — "Build complete transactional email systems: React Email templates, provider integration (Resend, Postmark, SendGrid, AWS SES), preview serv
+- **engineering-skills** — "Index of the engineering-team skills bundle for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw, and 6 more tools. Architecture, frontend,
+- **epic-design** — Build immersive, cinematic 2.5D interactive websites using scroll storytelling,
+- **gcp-cloud-architect** — "Design GCP architectures for startups and enterprises. Use when asked to design Google Cloud infrastructure, deploy to GKE or Cloud Run, co
+- **incident-commander** — "Comprehensive incident response framework from detection through resolution and post-incident review. Battle-tested SRE/DevOps practices: s
+- **incident-response** — "Use when a security incident has been detected or declared and needs classification, triage, escalation path determination, and forensic ev
+- **ms365-tenant-manager** — Microsoft 365 tenant administration for Global Administrators. Automate M365 tenant setup, Office 365 admin tasks, Azure AD user management,
+- **named-persona-adversarial-review** — "Code review through the lens of real engineers' documented philosophies (Torvalds, Thompson, Carmack, Kent Beck, Jobs, Cagan). Complements 
+- **red-team** — "Use when planning or executing authorized red team engagements, attack path analysis, or offensive security simulations. Covers MITRE ATT&C
+- **security-pen-testing** — "Use when the user asks to perform security audits, penetration testing, vulnerability scanning, OWASP Top 10 checks, or offensive security 
+- **senior-architect** — This skill should be used when the user asks to "design system architecture", "evaluate microservices vs monolith", "create architecture dia
+- **senior-backend** — Designs and implements backend systems including REST APIs, microservices, database architectures, authentication flows, and security harden
+- **senior-computer-vision** — Computer vision engineering skill for object detection, image segmentation, and visual AI systems. Covers CNN and Vision Transformer archite
+- **senior-data-engineer** — Data engineering skill for building scalable data pipelines, ETL/ELT systems, and data infrastructure. Expertise in Python, SQL, Spark, Airf
+- **senior-data-scientist** — World-class senior data scientist skill specialising in statistical modeling, experiment design, causal inference, and predictive analytics.
+- **senior-devops** — Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud platforms (AWS, GCP, Azure). Includes pipeline 
+- **senior-frontend** — Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React components, optimizing Nex
+- **senior-fullstack** — Fullstack development toolkit with project scaffolding for Next.js, FastAPI, MERN, and Django stacks, code quality analysis with security an
+- **senior-ml-engineer** — ML engineering skill for productionizing models, building MLOps pipelines, and integrating LLMs. Covers model deployment, feature stores, dr
+- **senior-prompt-engineer** — Use when the user asks to optimize prompts, design prompt templates, evaluate LLM outputs with an eval set, measure RAG retrieval quality, v
+- **senior-qa** — Generates unit tests, integration tests, and E2E tests for React/Next.js applications. Scans components to create Jest + React Testing Libra
+- **senior-secops** — Senior SecOps engineer skill for application security, vulnerability management, compliance verification, and secure development practices. 
+- **senior-security** — Use when the user asks for STRIDE threat modeling, DREAD risk scoring, data-flow-diagram threat analysis, or a quick secret scan — or when
+- **stripe-integration-expert** — "Production-grade Stripe integrations: subscriptions with trials and proration, one-time payments, usage-based billing, checkout sessions, i
+- **tdd-guide** — "Test-driven development skill for writing unit tests, generating test fixtures and mocks, analyzing coverage gaps, and guiding red-green-re
+- **tech-stack-evaluator** — Technology stack evaluation and comparison with TCO analysis, security assessment, and ecosystem health scoring. Use when comparing framewor
+- **threat-detection** — "Use when hunting for threats in an environment, analyzing IOCs, or detecting behavioral anomalies in telemetry. Covers hypothesis-driven th
+- **snowflake-development** — "Use when writing Snowflake SQL, building data pipelines with Dynamic Tables or Streams/Tasks, using Cortex AI functions, creating Cortex Ag
+- **agent-harness** — "Turn any domain folder of skills into a bounded agentic loop: compile a goal into a verifiable task plan, execute tasks with the domain's o
+- **agenthub** — "Multi-agent collaboration plugin that spawns N parallel subagents competing on the same task via git worktree isolation. Agents work indepe
+- **board** — "Read, write, and browse the AgentHub message board for agent coordination. Use when the user runs /hub:board or asks to post, read, or insp
+- **eval** — "Evaluate and rank agent results by metric or LLM judge for an AgentHub session. Use when the user runs /hub:eval or asks to score, compare,
+- **merge** — "Merge the winning agent's branch into base, archive losers, and clean up worktrees. Use when the user runs /hub:merge or asks to land the w
+- **run** — "One-shot lifecycle command that chains init → baseline → spawn → eval → merge in a single invocation. Use when the user runs /hub:r
+- **spawn** — "Launch N parallel subagents in isolated git worktrees to compete on the session task. Use when the user runs /hub:spawn or asks to start th
+- **status** — "Show DAG state, agent progress, and branch status for an AgentHub session. Use when the user runs /hub:status or asks how the AgentHub agen
+- **autoresearch-agent** — "Autonomous experiment loop that optimizes any file by a measurable metric. Inspired by Karpathy's autoresearch. The agent edits a target fi
+- **loop** — "Start an autonomous experiment loop with user-selected interval (10min, 1h, daily, weekly, monthly). Uses CronCreate for scheduling. Use wh
+- **resume** — "Resume a paused experiment. Checkout the experiment branch, read results history, continue iterating. Use when the user runs /ar:resume or 
+- **setup** — "Set up a new autoresearch experiment interactively. Collects domain, target file, eval command, metric, direction, and evaluator. Use when 
+- **behuman** — "Use when the user wants more human-like AI responses — less robotic, less listy, more authentic. Triggers: 'behuman', 'be real', 'like a 
+- **chaos-engineering** — Use when planning, running, or learning from chaos engineering experiments. Triggers on "chaos experiment", "fault injection", "gameday", "r
+- **claude-coach** — Personal coach that teaches users to become Claude power users. Use this skill the FIRST time a user asks to "learn Claude", "be a power use
+- **code-tour** — "Use when the user asks to create a CodeTour .tour file — persona-targeted, step-by-step walkthroughs that link to real files and line num
+- **collab-proof** — "Use when you want to understand what Claude contributed vs what you drove in a session. Triggers on: /collab-proof, session retrospective, 
+- **data-quality-auditor** — Audit datasets for completeness, consistency, accuracy, and validity. Profile data distributions, detect anomalies and outliers, surface str
+- **demo-video** — "Use when the user asks to create a demo video, product walkthrough, feature showcase, animated presentation, marketing video, or GIF from s
+- **docker-development** — "Docker and container development agent skill and plugin for Dockerfile optimization, docker-compose orchestration, multi-stage builds, and 
+- **feature-flags-architect** — Use when adding, retiring, or auditing feature flags. Triggers on "add a flag", "ship behind a flag", "rollout plan", "kill switch", "stale 
+- **grill-me** — Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use 
+- **grill-with-docs** — Docs-anchored grilling session — challenges a plan against the project's existing language (CONTEXT.md) and recorded decisions (docs/adr/)
+- **handoff** — Compact the current conversation into a handoff document for another agent to pick up. References existing artifacts (PRDs, plans, ADRs, iss
+- **helm-chart-builder** — "Helm chart development agent skill and plugin for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw — chart scaffolding, values design, te
+- **karpathy-coder** — Use when writing, reviewing, or committing code to enforce Karpathy's 4 coding principles — surface assumptions before coding, keep it sim
+- **kubernetes-operator** — Use when building a Kubernetes Operator — custom controllers that reconcile CRD state. Triggers on "build an operator", "CRD design", "rec
+- **llm-cost-optimizer** — "Use proactively whenever LLM API costs come up -- or should. Triggers include: 'my AI costs are too high', 'optimize token usage', 'which m
+- **llm-wiki** — Use when building or maintaining a persistent personal knowledge base (second brain) in Obsidian where an LLM incrementally ingests sources,
+- **minimalist** — "Use when the user asks to write code efficiently, avoid over-engineering, reduce dependencies, or prevent unnecessary abstractions. Enforce
+- **prompt-governance** — "Use when managing prompts in production at scale: versioning prompts, running A/B tests on prompts, building prompt registries, preventing 
+- **security-guidance** — PreToolUse security-anti-pattern hook for Claude Code. Catches 12 common security risks (command injection, XSS, SQL injection, unsafe deser
+- **skillopt-sleep** — "Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream' cycle, memory/s
+- **agent-designer** — "Use when the user asks to design a multi-agent system, pick an orchestration pattern (supervisor/swarm/pipeline), generate tool schemas for
+- **agent-workflow-designer** — "Design production-grade multi-agent workflows with clear pattern choice (sequential, parallel, hierarchical), handoff contracts, failure ha
+- **api-test-suite-builder** — "Use when the user asks to generate API tests, create integration test suites, test REST endpoints, or build contract tests."
+- **codebase-onboarding** — "Analyze a codebase and generate onboarding documentation for engineers, tech leads, and contractors. Fast fact-gathering and repeatable onb
+- **database-designer** — "Use when the user asks to design database schemas, plan data migrations, optimize queries, choose between SQL and NoSQL, or model data rela
+- **database-schema-designer** — "Use when the user asks to create ERD diagrams, normalize database schemas, design table relationships, or plan schema migrations."
+- **dependency-auditor** — "Audit and manage dependencies across multi-language projects. Identifies vulnerabilities, license conflicts, transitive dependency risks, a
+- **engineering-advanced-skills** — "Index of 37 advanced engineering agent skills for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw. Use when browsing or choosing among the
+- **env-secrets-manager** — "Manage environment-variable hygiene and secrets safety across local development and production. Practical auditing, drift awareness, rotati
+- **focused-fix** — "Use when the user asks to fix, debug, or make a specific feature/module/area work end-to-end. Triggers: 'make X work', 'fix the Y feature',
+- **full-page-screenshot** — "Use when the user asks to capture a full-page screenshot, long screenshot, or complete page capture of a web page. Handles SPA scroll conta
+- **git-worktree-manager** — "Run parallel feature work safely with Git worktrees. Standardizes branch isolation, port allocation, environment sync, and cleanup so each 
+- **interview-system-designer** — This skill should be used when the user asks to "design interview processes", "create hiring pipelines", "calibrate interview loops", "gener
+- **mcp-server-builder** — "Design and ship production-ready MCP (Model Context Protocol) servers from OpenAPI contracts instead of hand-written tool wrappers. Python 
+- **migration-architect** — "Zero-downtime migration planning, compatibility validation, and rollback strategy generation. Tools for system, database, and infrastructur
+- **monorepo-navigator** — "Navigate, manage, and optimize monorepos. Covers Turborepo, Nx, pnpm workspaces, and Lerna. Cross-package impact analysis, selective builds
+- **observability-designer** — "Design production-ready observability strategies combining metrics, logs, and traces. Includes SLI/SLO design, golden-signals monitoring, a
+- **performance-profiler** — "Systematic performance profiling for Node.js, Python, and Go applications. Identifies CPU, memory, and I/O bottlenecks, generates flamegrap
+- **pr-review-expert** — "Use when the user asks to review pull requests, analyze code changes, check for security issues in PRs, or assess code quality of diffs."
+- **rag-architect** — "Use when the user asks to design a RAG pipeline, choose a chunking strategy or embedding model, pick a vector database, or evaluate retriev
+- **runbook-generator** — "Generate operational runbooks from a service name — deployment, incident response, maintenance, and rollback workflows. Templated structu
+- **secrets-vault-manager** — "Use when the user asks to set up secret management infrastructure, integrate HashiCorp Vault, configure cloud secret stores (AWS Secrets Ma
+- **self-eval** — "Honestly evaluate AI work quality using a two-axis scoring system. Use after completing a task, code review, or work session to get an unbi
+- **ship-gate** — Pre-production audit that scans a codebase for security, database,
+- **skill-security-auditor** — Security audit and vulnerability scanner for AI agent skills before installation.
+- **skill-tester** — "Validate, test, and score the quality of skills within the claude-skills ecosystem. Comprehensive meta-skill: structure validation, Python 
+- **sample-skill** — Claude skill
+- **slo-architect** — Use when defining, reviewing, or operating SLOs/SLIs/error budgets. Triggers on "define an SLO", "what should our SLO be", "error budget", "
+- **spec-driven-workflow** — "Use when the user asks to write specs before code, define acceptance criteria, plan features before implementation, generate tests from spe
+- **sql-database-assistant** — "Use when the user asks to write SQL queries, optimize database performance, generate migrations, explore database schemas, or work with ORM
+- **tc-tracker** — "Use when the user asks to track technical changes, create change records, manage TC lifecycles, or hand off work between AI sessions. Cover
+- **tech-debt-tracker** — Scan codebases for technical debt, score severity, track trends, and generate prioritized remediation plans. Use when users mention tech deb
+- **statistical-analyst** — Run hypothesis tests, analyze A/B experiment results, calculate sample sizes, and interpret statistical significance with effect sizes. Use 
+- **strict-api** — "Use when the user says 'no hallucinations', 'verify APIs', 'reality check', or 'don't invent functions'. Prevents the agent from calling me
+- **terraform-patterns** — "Terraform infrastructure-as-code agent skill and plugin for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw. Covers module design patterns
+- **universal-scraping-architect** — "Use for web scraping, crawling, document extraction, API parsing, or building validation-heavy data pipelines using Firecrawl or local Pyth
+- **workflow-builder** — Design and write deterministic multi-agent workflow scripts (.js files in .claude/workflows/) for Claude Code's Workflow tool. Use when a us
+- **write-a-skill** — Create new agent skills with proper structure, progressive disclosure, and bundled resources. Use when user wants to create, write, build, o
+- **zero-hallucination-coder** — "Runs a disciplined Discuss -> Map -> Decompose -> Execute -> Verify loop that grounds code in verified structure — no invented APIs, no a
+- **business-investment-advisor** — "Business investment analysis and capital allocation advisor. Use when evaluating whether to invest in equipment, real estate, a new busines
+- **finance-skills** — "Router/index for the 2 finance skills bundled in this plugin: financial-analyst (ratio analysis, DCF valuation, budget variance, rolling fo
+- **financial-analyst** — Performs financial ratio analysis, DCF valuation, budget variance analysis, and rolling forecast construction for strategic decision-making.
+- **saas-metrics-coach** — SaaS financial health advisor. Use when a user shares revenue or customer numbers, or mentions ARR, MRR, churn, LTV, CAC, NRR, or asks how t
+- **loop-library** — Discover, find, compare, audit, repair, adapt, and design repeatable AI-agent loops with explicit triggers, actions, verification, stopping 
+- **design-system** — Captures the user's brand identity once via a 10-question onboarding wizard (primary/accent HEX + heading + body Google Fonts + design style
+- **markdown-html-orchestrator** — Use when a user wants to convert any markdown file in their Claude project into a single-file, lightly-interactive HTML — long-form docume
+- **md-document** — Converts long-form markdown (specs, RFCs, reports, plans, explainers) into a single-file, lightly-interactive HTML document with sticky TOC,
+- **md-review** — Converts a markdown PR writeup or code review (one with ```diff fenced blocks and severity-tagged > [!BLOCKER]/[!MAJOR]/[!MINOR]/[!NIT] call
+- **md-slides** — Converts a markdown deck (slides separated by `---` HR boundaries or by `# ` H1 headings, with optional `<!-- notes: ... -->` presenter note
+- **aeo** — "Answer Engine Optimization (AEO) skill — optimize content to be cited by AI language models (ChatGPT, Perplexity, Claude, Gemini, Mistral
+- **analytics-tracking** — "Set up, audit, and debug analytics tracking implementation — GA4, Google Tag Manager, event taxonomy, conversion tracking, and data quali
+- **campaign-analytics** — Analyzes campaign performance with multi-touch attribution, funnel conversion analysis, and ROI calculation for marketing optimization. Use 
+- **churn-prevention** — "Reduce voluntary and involuntary churn through cancel flow design, save offers, exit surveys, and dunning sequences. Use when designing or 
+- **cold-email** — "When the user wants to write, improve, or build a sequence of B2B cold outreach emails to prospects who haven't asked to hear from them. Us
+- **competitor-alternatives** — "When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions 'alt
+- **content-creator** — "Deprecated redirect skill that routes legacy 'content creator' requests to the correct specialist. Use when a user invokes 'content creator
+- **content-humanizer** — "Makes AI-generated content sound genuinely human — not just cleaned up, but alive. Use when content feels robotic, uses too many AI clich
+- **content-production** — "Full content production pipeline — takes a topic from blank page to published-ready piece. Use when you need to execute content: write a 
+- **content-strategy** — "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user m
+- **copy-editing** — "When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this copy,' 'review my copy,
+- **copywriting** — "When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature
+- **email-sequence** — When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when 
+- **form-cro** — When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms
+- **free-tool-strategy** — "When the user wants to build a free tool for marketing — lead generation, SEO value, or brand awareness. Use when they mention 'engineeri
+- **launch-strategy** — "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product
+- **local-seo-manager** — "Manage local SEO for service-area businesses — appliance repair, HVAC, plumbing, cleaning, and any business that serves customers at thei
+- **marketing-context** — "Create and maintain the marketing context document that all marketing skills read before starting. Use when the user mentions 'marketing co
+- **marketing-demand-acquisition** — Creates demand generation campaigns, optimizes paid ad spend across LinkedIn, Google, and Meta, develops SEO strategies, and structures part
+- **marketing-ideas** — "When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the user asks for 'market
+- **marketing-ops** — "Central router for the marketing skill ecosystem. Use when unsure which marketing skill to use, when orchestrating a multi-skill campaign, 
+- **marketing-psychology** — "When the user wants to apply psychological principles, mental models, or behavioral science to marketing. Also use when the user mentions '
+- **marketing-skills** — "Directory and router for the marketing skills library. Use when you need to find the right marketing skill for a task, see what marketing c
+- **marketing-strategy-pmm** — Product marketing skill for positioning, GTM strategy, competitive intelligence, and product launches. Use when the user asks about product 
+- **onboarding-cro** — When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user ment
+- **page-cro** — When the user wants to optimize, improve, or increase conversions on any marketing page — including homepage, landing pages, pricing pages
+- **paid-ads** — "When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platfor
+- **paywall-upgrade-cro** — When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use when the user mentions
+- **popup-cro** — When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also use when the user me
+- **pricing-strategy** — "Design, optimize, and communicate SaaS pricing — tier structure, value metrics, pricing pages, and price increase strategy. Use when buil
+- **programmatic-seo** — When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions "programmatic SEO," "templ
+- **prompt-engineer-toolkit** — "Turns marketing prompts into tested, versioned production assets: A/B prompt evaluation against structured test cases, immutable prompt ver
+- **referral-program** — "When the user wants to design, launch, or optimize a referral or affiliate program. Use when they mention 'referral program,' 'affiliate pr
+- **schema-markup** — "When the user wants to implement, audit, or validate structured data (schema markup) on their website. Use when the user mentions 'structur
+- **seo-audit** — When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "w
+- **signup-flow-cro** — When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions "signup c
+- **site-architecture** — "When the user wants to audit, redesign, or plan their website's structure, URL hierarchy, navigation design, or internal linking strategy. 
+- **social-content** — "When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or 
+- **social-media-analyzer** — Social media campaign analysis and performance tracking. Calculates engagement rates, ROI, and benchmarks across platforms. Use when analyzi
+- **social-media-manager** — "When the user wants to develop social media strategy, plan content calendars, manage community engagement, or grow their social presence ac
+- **webinar-marketing** — "When the user wants to plan, promote, run, or improve a webinar or virtual event to generate and convert demand. Use when the user mentions
+- **x-twitter-growth** — "X/Twitter growth engine for building audience, crafting viral content, and analyzing engagement. Use when the user wants to grow on X/Twitt
+- **youtube-full** — "Use when the user needs YouTube transcripts, video search, channel browsing, playlist extraction, or content monitoring. Trigger phrases: '
+- **video-content-strategist** — "Use when planning video content strategy, writing video scripts, optimizing YouTube channels, building short-form video pipelines (Reels, T
+- **landing** — "Generates a premium single-page HTML landing page with 3D CSS animations, GSAP scroll effects, and mouse-parallax depth. Forcing intake (pr
+- **agile-product-owner** — Agile product ownership for backlog management and sprint execution. Covers user story writing, acceptance criteria, sprint planning, and ve
+- **apple-hig-expert** — "Audits and designs iOS/macOS/watchOS/visionOS interfaces against the Apple Human Interface Guidelines, including the Liquid Glass design la
+- **code-to-prd** — "Reverse-engineer any codebase into a complete Product Requirements Document (PRD). Analyzes routes, components, state management, API integ
+- **research-summarizer** — "Structured research summarization agent skill for non-dev users. Handles academic papers, web articles, reports, and documentation. Extract
+- **competitive-teardown** — "Analyzes competitor products and companies by synthesizing data from pricing pages, app store reviews, job postings, SEO signals, and socia
+- **experiment-designer** — Use when planning product experiments, writing testable hypotheses, estimating sample size, prioritizing tests, or interpreting A/B outcomes
+- **landing-page-generator** — "Generates high-converting landing pages as complete Next.js/React (TSX) components with Tailwind CSS. Creates hero sections, feature grids,
+- **product-analytics** — Use when defining product KPIs, building metric dashboards, running cohort or retention analysis, or interpreting feature adoption trends ac
+- **product-discovery** — Use when validating product opportunities, mapping assumptions, planning discovery sprints, or testing problem-solution fit before committin
+- **product-manager-toolkit** — Comprehensive toolkit for product managers including RICE prioritization, customer interview analysis, PRD templates, discovery frameworks, 
+- **product-skills** — "Use when coordinating product work across the 12 bundled product sub-skills (RICE, OKRs, UX research, design tokens, competitive teardown, 
+- **product-strategist** — Strategic product leadership toolkit for Head of Product covering OKR cascade generation, quarterly planning, competitive landscape analysis
+- **roadmap-communicator** — Use when preparing roadmap narratives, release notes, changelogs, or stakeholder updates tailored for executives, engineering teams, and cus
+- **saas-scaffolder** — "Generates complete, production-ready SaaS project boilerplate including authentication, database schemas, billing integration, API routes, 
+- **spec-to-repo** — "Use when the user says 'build me an app', 'create a project from this spec', 'scaffold a new repo', 'generate a starter', 'turn this idea i
+- **ui-design-system** — UI design system toolkit for Senior UI Designer including design token generation, component documentation, responsive design calculations, 
+- **ux-researcher-designer** — UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation, journey mapping, usability testin
+- **andreessen** — "Marc Andreessen-mode decision and productivity skill. A blunt, market-first operator that pressure-tests ideas, ventures, features, and car
+- **capture** — "Captures and organizes chaotic brain dumps into a structured, actionable system with zero information loss. Use this skill whenever the use
+- **deep-work** — Use when someone wants to plan a deep work day, time-block their calendar or task list, budget or cut shallow work, protect focus hours, tra
+- **inbox-setup** — "One-time setup skill that builds a personalized inbox triage knowledge base via interactive interview. Interviews the user about their emai
+- **inbox-triage** — "Runs a full inbox triage using the knowledge base created by the 'inbox-setup' skill. Light-intake by design (most invocations skip questio
+- **fable-goal** — Convert a rambling description of a desired outcome into one polished, autonomous /goal prompt ready to paste into a fresh session. Use when
+- **meetings** — Use when someone wants to decide whether a meeting is worth calling, price a meeting in dollars, build a timeboxed agenda with desired outco
+- **reflect** — "Mid-conversation reflection skill that pauses execution and zooms out from detail-mode to honestly reassess direction, assumptions, and bia
+- **roast** — Use when someone asks to roast an idea, pressure-test or stress-test an idea, validate a business idea, "convene the panel", get a brutal se
+- **weekly-review** — Use when someone wants to run a weekly review, close open loops, audit stalled projects and commitments, get their system back to trusted, r
+- **atlassian-admin** — Atlassian Administrator for managing and organizing Atlassian products (Jira, Confluence, Bitbucket, Trello), users, permissions, security, 
+- **atlassian-templates** — Atlassian Template and Files Creator/Modifier expert for creating, modifying, and managing Jira and Confluence templates, blueprints, custom
+- **confluence-expert** — Atlassian Confluence expert for creating and managing spaces, knowledge bases, and documentation. Configures space permissions and hierarchi
+- **jira-expert** — Atlassian Jira expert for creating and managing projects, planning, product discovery, JQL queries, workflows, custom fields, automation, re
+- **meeting-analyzer** — Analyzes meeting transcripts and recordings to surface behavioral patterns, communication anti-patterns, and actionable coaching feedback. U
+- **pm-skills** — "Use when coordinating project-delivery work across the 8 project-management sub-skills — sprint/velocity analytics, portfolio health, Jir
+- **scrum-master** — "Advanced Scrum Master skill for data-driven agile team analysis and coaching. Use when the user asks about sprint planning, velocity tracki
+- **senior-pm** — Senior Project Manager for enterprise software, SaaS, and digital transformation projects. Specializes in portfolio management, quantitative
+- **team-communications** — Write internal company communications — 3P updates (Progress/Plans/Problems), company-wide newsletters, FAQ roundups, incident reports, le
+- **eu-ai-act-specialist** — "EU AI Act (Regulation (EU) 2024/1689) operational compliance for compliance teams. Three Article-level decisions: (1) What's the risk tier 
+- **iso42001-specialist** — "ISO/IEC 42001:2023 AI Management System (AIMS) specialist for compliance teams running internal audits. Three decisions: (1) Where are the 
+- **agent-decision-receipts** — "Mint a tamper-evident, post-quantum-signed receipt for a consequential agent action (deploy, delete, pay, grant-access, model decision) so 
+- **capa-officer** — CAPA system management for medical device QMS. Covers root cause analysis, corrective action planning, effectiveness verification, and CAPA 
+- **fda-consultant-specialist** — FDA regulatory consultant for medical device companies. Provides 510(k)/PMA/De Novo pathway guidance, QMSR (21 CFR 820, which incorporates I
+- **gdpr-dsgvo-expert** — GDPR and German DSGVO compliance automation. Scans codebases for privacy risks, generates DPIA documentation, tracks data subject rights req
+- **information-security-manager-iso27001** — ISO 27001 ISMS implementation and cybersecurity governance for HealthTech and MedTech companies. Use when designing an ISMS, running securit
+- **isms-audit-expert** — Information Security Management System (ISMS) audit expert for ISO 27001 compliance verification, security control assessment, and certifica
+- **mdr-745-specialist** — EU MDR 2017/745 compliance specialist for medical device classification, technical documentation, clinical evidence, and post-market surveil
+- **qms-audit-expert** — ISO 13485 internal audit expertise for medical device QMS. Covers audit planning, execution, nonconformity classification, and CAPA verifica
+- **quality-documentation-manager** — Document control system management for medical device QMS. Covers document numbering, version control, change management, and 21 CFR Part 11
+- **quality-manager-qmr** — Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech companies. Provides quality system governance, management review 
+- **quality-manager-qms-iso13485** — ISO 13485 Quality Management System implementation and maintenance for medical device organizations. Provides QMS design, documentation cont
+- **ra-qm-skills** — "Router/index for the 15 regulatory & quality-management skills bundled in this plugin (ISO 13485 QMS, EU MDR 2017/745, FDA submissions unde
+- **regulatory-affairs-head** — Senior Regulatory Affairs Manager for HealthTech and MedTech companies. Prepares FDA 510(k), De Novo, and PMA submission packages; analyzes 
+- **risk-management-specialist** — Medical device risk management specialist implementing ISO 14971 throughout product lifecycle. Provides risk analysis, risk evaluation, risk
+- **soc2-compliance** — "Use when the user asks to prepare for SOC 2 audits, map Trust Service Criteria, build control matrices, collect audit evidence, perform gap
+- **clinical-research** — Use when designing a prospective clinical study before submission — selecting and classifying endpoints (primary / key-secondary / explora
+- **market-research** — Use when doing upstream market-research methodology — sizing a market as TAM/SAM/SOM computed BOTH top-down and bottoms-up (never a single
+- **product-research** — Use when planning and synthesizing product/user research as a method-and-repository discipline — selecting the right method for the goal (
+- **research-finance** — Use when managing the money for an internal R&D program or portfolio — building a multi-period program budget with the F&A (indirect) spli
+- **research-ops-skills** — Use when planning, funding, scoping, or synthesizing enterprise research across workstreams — clinical study design, R&D program finance, 
+- **deep-research** — "Run a disciplined, multi-source research investigation for a high-stakes question or decision — fan-out web search across many channels, 
+- **dossier** — "Decision-grade entity research skill — produces a hypothesis-tested dossier on a specific company, person, nonprofit, or government org, 
+- **grants** — "NIH grant research skill for clinical researchers. Grill-me intake (research idea + career stage + preliminary data + environment + submiss
+- **litreview** — "Academic literature orientation skill that searches papers via free keyless APIs (PubMed E-utilities + OpenAlex) by default — with the Co
+- **notebooklm** — "Browser automation skill for controlling Google's NotebookLM. Use when the user wants anything done in NotebookLM (e.g., 'open NotebookLM',
+- **patent** — "Patent prior-art and landscape intelligence skill — not generic patent help. Commits to one of five sub-use-cases via forcing intake (nov
+- **pulse** — "Multi-source recency research skill that takes the pulse of any topic across Reddit, Hacker News, the open web, and optionally X/Twitter wi
+- **research** — Default entry point for any research request — a hybrid router that classifies the question deterministically and either delegates to a sp
+- **syllabus** — "Generates a curated supplementary reading list from any course syllabus using Consensus academic search. Grill-me intake (syllabus input fo
