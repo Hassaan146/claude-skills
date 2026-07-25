@@ -50,3 +50,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **domain-name-brainstormer** — Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai, etc.). Saves hours of brainstorming and manual c
 - **email-drafter** — Write professional emails for any situation — outreach, follow-ups, negotiations, updates
 - **explainer-graphic** — Create visual infographics using real-world analogies
+- **file-organizer** — Intelligently organizes your files and folders across your computer by understanding context, finding duplicates, suggesting better structures, and automating cleanup tas
