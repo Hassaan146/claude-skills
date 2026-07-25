@@ -113,3 +113,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **doc-coauthoring** — Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, deci _(from anthropics/skills)_
 - **skill-router** — Automatic skill dispatcher: reads the prompt, selects every applicable skill (one or many), runs them in order; token-optimization + caveman on by default _(custom, built for this collection)_
 - **receiving-code-review** — Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires  _(from obra/superpowers)_
+- **subagent-driven-development** — Use when executing implementation plans with independent tasks in the current session _(from obra/superpowers)_
