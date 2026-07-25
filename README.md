@@ -40,3 +40,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **contract-reviewer** — Review any contract and flag what matters before you sign. Use this skill when the user says "review this contract", "should I sign this", "check this agreement", "contra
 - **copywriter-skill** — Use when the user needs to write, rewrite, review, or critique commercial copy meant to drive
 - **customize** — Show how to customize these skills to your specific use case. Use this skill when the user says "customize", "customize my skills", "how do I edit skills", "make these mi
+- **data-analysis** — Use when the user needs to design, run, or audit product or GTM analytics — metric hierarchies and north stars, funnels, cohort retention, churn, pipeline velocity, for
