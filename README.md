@@ -74,3 +74,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **prospecting** — Use when the user needs to find, prioritize, or engage B2B prospects — defining an ICP, tiering accounts, building or enriching lists, reading buying signals, designing
 - **quick-research** — Research any topic from multiple sources and deliver a clean summary report
 - **raffle-winner-picker** — Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, unbiased selection with transparency.
+- **receipt-scanner** — Read PDF receipts and invoices, extract amounts, and build an expense report
