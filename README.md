@@ -63,3 +63,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **meeting-insights-analyzer** — Analyzes meeting transcripts and recordings to uncover behavioral patterns, communication insights, and actionable feedback. Identifies when you avoid conflict, use fille
 - **morning-briefing** — Daily industry scan with top content opportunities and urgency levels
 - **morning** — "Render the user's morning brief as a styled HTML artifact, or set it up as a recurring weekday task. Use only when the user explicitly asks to run, see, or set up their 
+- **motion-picture** — "Use when planning, auditing, or speccing a video's motion and visual craft: shot lists, storyboards, color scripts, transitions, easing, kinetic typography, pacing, rete
