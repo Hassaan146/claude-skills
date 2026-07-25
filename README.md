@@ -95,3 +95,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **ui-styling** — Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs
 - **ui-ux-pro-max** — "UI/UX design intelligence for web and mobile. Includes 50+ styles, 161 color palettes, 57 font pairings, 161 product types, 99 UX guidelines, and 25 chart types across 1
 - **vibe-coding-rules** — 31-area production-readiness standard for AI-generated apps, APIs, backends,
+- **visual-page-builder** — Generate beautiful self-contained HTML pages that explain any concept visually
