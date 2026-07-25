@@ -24,3 +24,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 ## Skills in this collection
 
 - **animated-website** — Turn any video into a luxury scroll-animated website with parallax effects
+- **artifacts-builder** — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex a
