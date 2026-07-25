@@ -89,7 +89,6 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **socratic** — Socratic questioning to examine beliefs, uncover assumptions, and develop deeper understanding. Use to challenge thinking, evaluate proposals, or teach without lecturing.
 - **software-architect** — Use when the user is deciding, reviewing, or second-guessing a software architecture or tech-stack choice — monolith vs microservices vs serverless vs event-driven, bac
 - **tailored-resume-generator** — Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances
-- **template-skill** — Replace with description of the skill and when Claude should use it.
 - **theme-factory** — Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that y
 - **twitter-algorithm-optimizer** — Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit user tweets to improve engagement and visibility based on h
 - **ui-styling** — Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs
@@ -331,7 +330,6 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **ship-gate** — Pre-production audit that scans a codebase for security, database,
 - **skill-security-auditor** — Security audit and vulnerability scanner for AI agent skills before installation.
 - **skill-tester** — "Validate, test, and score the quality of skills within the claude-skills ecosystem. Comprehensive meta-skill: structure validation, Python 
-- **sample-skill** — Claude skill
 - **slo-architect** — Use when defining, reviewing, or operating SLOs/SLIs/error budgets. Triggers on "define an SLO", "what should our SLO be", "error budget", "
 - **spec-driven-workflow** — "Use when the user asks to write specs before code, define acceptance criteria, plan features before implementation, generate tests from spe
 - **sql-database-assistant** — "Use when the user asks to write SQL queries, optimize database performance, generate migrations, explore database schemas, or work with ORM
