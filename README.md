@@ -38,3 +38,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **consolidate-memory** — "Reflective pass over your memory files — merge duplicates, fix stale facts, prune the index."
 - **content-research-writer** — Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section
 - **contract-reviewer** — Review any contract and flag what matters before you sign. Use this skill when the user says "review this contract", "should I sign this", "check this agreement", "contra
+- **copywriter-skill** — Use when the user needs to write, rewrite, review, or critique commercial copy meant to drive
