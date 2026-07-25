@@ -103,3 +103,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **vibe-coding-rules.md** — Full vibe-coding production-readiness rules (from ai-app-survival-kit)
 - **token-optimization.md** — Token optimization skill (from ai-app-survival-kit)
 - **full-checklist.md** — Skills reference: the complete 31-area checklist (from ai-app-survival-kit)
+- **brainstorming** — "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user inten _(from obra/superpowers)_
