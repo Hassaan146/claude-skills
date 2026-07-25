@@ -75,3 +75,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **quick-research** — Research any topic from multiple sources and deliver a clean summary report
 - **raffle-winner-picker** — Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, unbiased selection with transparency.
 - **receipt-scanner** — Read PDF receipts and invoices, extract amounts, and build an expense report
+- **redteam** — Red team adversarial analysis to find weaknesses, vulnerabilities, and failure modes. Use before launches, for security review, or when a plan feels too perfect.
