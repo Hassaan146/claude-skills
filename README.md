@@ -116,3 +116,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **subagent-driven-development** — Use when executing implementation plans with independent tasks in the current session _(from obra/superpowers)_
 - **using-git-worktrees** — Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace ex _(from obra/superpowers)_
 - **using-superpowers** — Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying quest _(from obra/superpowers)_
+- **writing-skills** — Use when creating new skills, editing existing skills, or verifying skills work before deployment _(from obra/superpowers)_
