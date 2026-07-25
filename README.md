@@ -107,3 +107,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **test-driven-development** — Use when implementing any feature or bugfix, before writing implementation code _(from obra/superpowers)_
 - **systematic-debugging** — Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes _(from obra/superpowers)_
 - **writing-plans** — Use when you have a spec or requirements for a multi-step task, before touching code _(from obra/superpowers)_
+- **executing-plans** — Use when you have a written implementation plan to execute in a separate session with review checkpoints _(from obra/superpowers)_
