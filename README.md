@@ -48,3 +48,4 @@ git clone https://github.com/Hassaan146/claude-skills.git && mkdir -p ~/.claude/
 - **distinctive-frontend** — "Create visually distinctive, high-impact frontend interfaces that avoid generic 'AI slop' aesthetics (Inter/Roboto fonts, purple gradients, minimal animations). Applies 
 - **docx** — "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention o
 - **domain-name-brainstormer** — Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai, etc.). Saves hours of brainstorming and manual c
+- **email-drafter** — Write professional emails for any situation — outreach, follow-ups, negotiations, updates
