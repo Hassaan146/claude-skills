@@ -1,0 +1,550 @@
+{
+ "frontend": {
+  "about": "Frontend, UI/UX, any page, app screen or component",
+  "match": "front.?end|ui\\b|ux\\b|landing|web ?(page|site|app)|website|dashboard|component|redesign|css|tailwind|react|next\\.?js|layout|animat|screen|portfolio",
+  "lead": [
+   "ui-ux-pro-max",
+   "frontend-design",
+   "distinctive-frontend",
+   "ui-styling",
+   "unslop-anything",
+   "a11y-audit"
+  ],
+  "more": [
+   "epic-design",
+   "animated-website",
+   "web-artifacts-builder",
+   "artifacts-builder",
+   "ui-design-system",
+   "design",
+   "design-system",
+   "senior-frontend",
+   "landing",
+   "landing-page-generator",
+   "theme-factory",
+   "apple-hig-expert",
+   "ux-researcher-designer",
+   "brand-guidelines",
+   "full-page-screenshot",
+   "webapp-testing"
+  ]
+ },
+ "visual": {
+  "about": "Diagrams, infographics, slides, art, images, charts",
+  "match": "diagram|infographic|visual|slide|deck|poster|chart|graph|draw|image|gif|art\\b|screenshot",
+  "lead": [
+   "explainer-graphic",
+   "visual-page-builder",
+   "workflow-visualizer",
+   "slide-deck-builder"
+  ],
+  "more": [
+   "dataviz",
+   "canvas-design",
+   "algorithmic-art",
+   "image-enhancer",
+   "slack-gif-creator",
+   "md-slides",
+   "markdown-html-orchestrator"
+  ]
+ },
+ "research": {
+  "about": "Find out, compare, explain",
+  "match": "research|explain|what is|how does|compare|find out|investigate|latest|vs\\b|look into",
+  "lead": [
+   "quick-research",
+   "research"
+  ],
+  "more": [
+   "deep-research",
+   "research-summarizer",
+   "litreview",
+   "pulse",
+   "dossier",
+   "patent",
+   "market-research",
+   "notebooklm",
+   "llm-wiki",
+   "research-ops-skills"
+  ]
+ },
+ "learning": {
+  "about": "Learn a topic, study, be taught",
+  "match": "learn|teach|study|roadmap|course|exam|understand",
+  "lead": [
+   "learning-path-generator",
+   "learn"
+  ],
+  "more": [
+   "socratic",
+   "socrates",
+   "syllabus",
+   "claude-coach",
+   "codebase-onboarding",
+   "code-tour",
+   "developer-growth-analysis"
+  ]
+ },
+ "documents": {
+  "about": "Word, PDF, Excel, PowerPoint, reports, invoices, CVs",
+  "match": "\\bcv\\b|resume|docx?|pdf|excel|xlsx|sheet|report|document|pptx|powerpoint|invoice|receipt|contract|proposal|letter",
+  "lead": [
+   "docx",
+   "pdf"
+  ],
+  "more": [
+   "xlsx",
+   "pptx",
+   "doc-coauthoring",
+   "tailored-resume-generator",
+   "md-document",
+   "md-review",
+   "contract-reviewer",
+   "contract-and-proposal-writer",
+   "invoice-generator",
+   "invoice-organizer",
+   "receipt-scanner",
+   "internal-comms",
+   "confluence-expert"
+  ]
+ },
+ "writing": {
+  "about": "Any prose: edit, humanize, email, scripts, posts",
+  "match": "write|rewrite|copy|email|essay|post\\b|caption|script|humani|proofread|grammar|tone|bio",
+  "lead": [
+   "copywriter-skill",
+   "content-humanizer",
+   "copy-editing"
+  ],
+  "more": [
+   "copywriting",
+   "content-research-writer",
+   "content-production",
+   "email-drafter",
+   "email-sequence",
+   "cold-email",
+   "email-template-builder",
+   "script-writer-skill",
+   "team-communications",
+   "behuman"
+  ]
+ },
+ "seo": {
+  "about": "Get found in Google and AI search",
+  "match": "seo|google rank|search console|keyword|sitemap|schema|ai search",
+  "lead": [
+   "seo",
+   "seo-audit",
+   "schema-markup",
+   "aeo"
+  ],
+  "more": [
+   "programmatic-seo",
+   "site-architecture",
+   "local-seo-manager",
+   "app-store-optimization"
+  ]
+ },
+ "marketing": {
+  "about": "Campaigns, content, social, ads, launches",
+  "match": "marketing|campaign|social|instagram|linkedin|twitter|youtube|ads?\\b|launch|audience|brand|content (plan|strategy)",
+  "lead": [
+   "marketing-context",
+   "content-strategy",
+   "social-content",
+   "launch-strategy"
+  ],
+  "more": [
+   "marketing-ops",
+   "marketing-skills",
+   "marketing-ideas",
+   "marketing-psychology",
+   "marketing-strategy-pmm",
+   "marketing-demand-acquisition",
+   "campaign-analytics",
+   "social-media-manager",
+   "social-media-analyzer",
+   "x-twitter-growth",
+   "twitter-algorithm-optimizer",
+   "ad-creative",
+   "paid-ads",
+   "competitive-ads-extractor",
+   "free-tool-strategy",
+   "referral-program",
+   "webinar-marketing",
+   "prompt-engineer-toolkit",
+   "morning-briefing"
+  ]
+ },
+ "conversion": {
+  "about": "Signup, forms, popups, pricing page, A/B tests",
+  "match": "conversion|signup|sign.?up|form\\b|popup|onboarding|paywall|a/b|churn|checkout",
+  "lead": [
+   "page-cro",
+   "form-cro",
+   "ab-test-setup"
+  ],
+  "more": [
+   "signup-flow-cro",
+   "onboarding-cro",
+   "popup-cro",
+   "paywall-upgrade-cro",
+   "churn-prevention",
+   "analytics-tracking"
+  ]
+ },
+ "sales": {
+  "about": "Leads, outreach, deals, pricing, GTM",
+  "match": "lead|outreach|sales|prospect|client|pricing|gtm|go.to.market|crm|deal|freelanc|proposal",
+  "lead": [
+   "prospecting",
+   "sales-skill",
+   "lead-research-assistant",
+   "channel-expert"
+  ],
+  "more": [
+   "cold-email",
+   "pricing",
+   "pricing-strategist",
+   "pricing-strategy",
+   "sales-engineer",
+   "rfp-responder",
+   "customer-success-manager",
+   "competitor-alternatives",
+   "competitive-teardown",
+   "competitive-intel",
+   "business-growth-skills"
+  ]
+ },
+ "product": {
+  "about": "Decide what to build, specs, roadmap, metrics",
+  "match": "product|prd|spec\\b|feature idea|roadmap|user stor|mvp|requirement|idea\\b|startup",
+  "lead": [
+   "product-discovery",
+   "product-spec",
+   "product-position"
+  ],
+  "more": [
+   "product-manager-toolkit",
+   "product-strategist",
+   "product-research",
+   "product-analytics",
+   "product-skills",
+   "agile-product-owner",
+   "roadmap-communicator",
+   "experiment-designer",
+   "code-to-prd",
+   "plg-skill",
+   "saas-metrics-coach"
+  ]
+ },
+ "pressure-test": {
+  "about": "Challenge an idea or plan, get an honest verdict",
+  "match": "should i|is it worth|pressure.?test|roast|challenge|risk|best option|honest|decide|decision",
+  "lead": [
+   "andreessen",
+   "premortem",
+   "grill-me"
+  ],
+  "more": [
+   "roast",
+   "grill-with-docs",
+   "reflect",
+   "founder-coach",
+   "domain-name-brainstormer",
+   "arquiteto-de-empresa",
+   "difficult-conversation-prep",
+   "self-eval"
+  ]
+ },
+ "build": {
+  "about": "Build or change software",
+  "match": "build|implement|create an? (app|api|tool|feature)|add (a )?feature|code\\b|develop|refactor",
+  "lead": [
+   "brainstorming",
+   "writing-plans",
+   "test-driven-development",
+   "vibe-coding-rules"
+  ],
+  "more": [
+   "spec-driven-workflow",
+   "spec-to-repo",
+   "executing-plans",
+   "subagent-driven-development",
+   "tdd-guide",
+   "focused-fix",
+   "minimalist",
+   "karpathy-coder",
+   "zero-hallucination-coder",
+   "strict-api",
+   "build-for-maintenance",
+   "saas-scaffolder",
+   "engineering-skills",
+   "engineering-advanced-skills",
+   "using-git-worktrees",
+   "git-worktree-manager",
+   "monorepo-navigator",
+   "feature-flags-architect",
+   "tc-tracker"
+  ]
+ },
+ "architecture": {
+  "about": "System design and stack choices",
+  "match": "architect|system design|scal(e|ing)|tech stack|microservice|design pattern",
+  "lead": [
+   "software-architect",
+   "senior-architect",
+   "tech-stack-evaluator"
+  ],
+  "more": [
+   "migration-architect",
+   "observability-designer",
+   "slo-architect",
+   "performance-profiler",
+   "tech-debt-tracker",
+   "chaos-engineering"
+  ]
+ },
+ "backend": {
+  "about": "APIs, servers, payments, integrations",
+  "match": "back.?end|api\\b|endpoint|fastapi|django|express|node|webhook|stripe|auth|server",
+  "lead": [
+   "senior-backend",
+   "api-design-reviewer"
+  ],
+  "more": [
+   "senior-fullstack",
+   "api-test-suite-builder",
+   "stripe-integration-expert"
+  ]
+ },
+ "data": {
+  "about": "Databases, SQL, data pipelines, analysis, statistics",
+  "match": "database|sql|schema|postgres|neon|supabase|data (pipeline|analysis|set)|statistic|csv|analy[sz]e data",
+  "lead": [
+   "database-designer",
+   "sql-database-assistant",
+   "data-analysis"
+  ],
+  "more": [
+   "database-schema-designer",
+   "senior-data-engineer",
+   "senior-data-scientist",
+   "data-quality-auditor",
+   "statistical-analyst",
+   "financial-analyst",
+   "finance-skills",
+   "budget-dashboard"
+  ]
+ },
+ "ai": {
+  "about": "Agents, LLM apps, RAG, MCP, prompts, ML, vision",
+  "match": "agent|llm|\\bai\\b|rag\\b|mcp|prompt|claude|openai|model|langgraph|langchain|machine learning|vision|embedding",
+  "lead": [
+   "claude-api",
+   "agent-designer",
+   "rag-architect",
+   "senior-prompt-engineer"
+  ],
+  "more": [
+   "agent-workflow-designer",
+   "agent-harness",
+   "agenthub",
+   "workflow-builder",
+   "mcp-builder",
+   "mcp-server-builder",
+   "prompt-governance",
+   "llm-cost-optimizer",
+   "langsmith-fetch",
+   "senior-ml-engineer",
+   "senior-computer-vision",
+   "ai-security",
+   "autoresearch-agent",
+   "loop",
+   "loop-library",
+   "dispatching-parallel-agents",
+   "spawn",
+   "board",
+   "eval",
+   "merge",
+   "status",
+   "run",
+   "setup",
+   "resume",
+   "agent-decision-receipts"
+  ]
+ },
+ "fix": {
+  "about": "Bugs, errors, failing tests, crashes",
+  "match": "bug|error|fail|broken|not working|crash|fix\\b|debug|issue",
+  "lead": [
+   "systematic-debugging",
+   "focused-fix"
+  ],
+  "more": [
+   "fix",
+   "performance-profiler"
+  ]
+ },
+ "review-ship": {
+  "about": "Review, test, commit, release",
+  "match": "review|test|commit|push|pull request|\\bpr\\b|merge|ship|release|final",
+  "lead": [
+   "requesting-code-review",
+   "verification-before-completion",
+   "code-reviewer"
+  ],
+  "more": [
+   "adversarial-reviewer",
+   "receiving-code-review",
+   "pr-review-expert",
+   "named-persona-adversarial-review",
+   "finishing-a-development-branch",
+   "ship-gate",
+   "changelog-generator",
+   "senior-qa",
+   "pw",
+   "generate",
+   "review",
+   "coverage",
+   "init",
+   "migrate",
+   "report",
+   "demo-video",
+   "collab-proof"
+  ]
+ },
+ "deploy": {
+  "about": "Hosting, CI/CD, cloud, containers, incidents",
+  "match": "deploy|host(ing)?|vercel|railway|docker|kubernetes|aws|azure|gcp|ci/?cd|pipeline|terraform|server down|incident",
+  "lead": [
+   "devops",
+   "senior-devops",
+   "ci-cd-pipeline-builder",
+   "env-secrets-manager"
+  ],
+  "more": [
+   "docker-development",
+   "helm-chart-builder",
+   "kubernetes-operator",
+   "terraform-patterns",
+   "aws-solution-architect",
+   "azure-cloud-architect",
+   "gcp-cloud-architect",
+   "runbook-generator",
+   "incident-commander"
+  ]
+ },
+ "security": {
+  "about": "Secrets, vulnerabilities, privacy",
+  "match": "secur|vulnerab|secret|leak|api key|pentest|privacy|gdpr|soc ?2|hack\\b|prompt injection",
+  "lead": [
+   "senior-security",
+   "security-guidance",
+   "dependency-auditor"
+  ],
+  "more": [
+   "security-pen-testing",
+   "senior-secops",
+   "cloud-security",
+   "secrets-vault-manager",
+   "incident-response",
+   "threat-detection",
+   "red-team",
+   "redteam",
+   "skill-security-auditor",
+   "gdpr-dsgvo-expert",
+   "soc2-compliance"
+  ]
+ },
+ "automation": {
+  "about": "Browser, scraping, connected apps, schedules",
+  "match": "automat|scrap|crawl|browser|gmail|slack|google (sheet|drive|calendar)|jira|schedule|every (day|week)|workflow",
+  "lead": [
+   "browser-automation",
+   "universal-scraping-architect",
+   "connect"
+  ],
+  "more": [
+   "connect-apps",
+   "google-workspace-cli",
+   "jira-expert",
+   "schedule",
+   "setup-cowork",
+   "inbox-triage",
+   "inbox-setup",
+   "process-mapper",
+   "knowledge-ops",
+   "business-operations-skills"
+  ]
+ },
+ "planning": {
+  "about": "Plan the day, week, project, meetings",
+  "match": "plan my|to.?do|week(ly)?|focus|meeting|agenda|project plan|sprint|organi[sz]e|goal",
+  "lead": [
+   "deep-work",
+   "weekly-review",
+   "capture"
+  ],
+  "more": [
+   "morning",
+   "meetings",
+   "meeting-analyzer",
+   "meeting-insights-analyzer",
+   "senior-pm",
+   "pm-skills",
+   "scrum-master",
+   "fable-goal",
+   "handoff"
+  ]
+ },
+ "files": {
+  "about": "Organize files and folders, downloads, video",
+  "match": "folder|files?\\b|organi[sz]e|download|duplicate|youtube|video|transcript",
+  "lead": [
+   "file-organizer",
+   "youtube-full"
+  ],
+  "more": [
+   "youtube-downloader",
+   "motion-picture",
+   "video-content-strategist",
+   "raffle-winner-picker"
+  ]
+ },
+ "skills-memory": {
+  "about": "Skills, plugins, memory, Claude setup",
+  "match": "skill|plugin|memory|remember|router|claude code",
+  "lead": [
+   "skill-creator",
+   "write-a-skill"
+  ],
+  "more": [
+   "writing-skills",
+   "skill-tester",
+   "skill-share",
+   "skillopt-sleep",
+   "customize",
+   "memory-review",
+   "memory-status",
+   "consolidate-memory",
+   "self-improving-agent",
+   "promote",
+   "extract",
+   "remember",
+   "token-optimization",
+   "using-superpowers"
+  ]
+ },
+ "hiring": {
+  "about": "Jobs, interviews, hiring",
+  "match": "\\bjob|interview|hiring|recruit|\\bcv\\b|resume|career",
+  "lead": [
+   "tailored-resume-generator"
+  ],
+  "more": [
+   "interview-system-designer",
+   "difficult-conversation-prep"
+  ]
+ }
+}

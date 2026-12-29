@@ -1,124 +1,78 @@
 ---
 name: skill-router
-description: >-
-  Automatic skill dispatcher over the whole catalog. The instant it is
-  invoked, CAVEMAN mode activates (always, before anything else — every
-  routed reply is compressed). Then it reads the user's prompt, matches it
-  to skill CATEGORY BUNDLES (a frontend request triggers ALL frontend/UI-UX
-  skills, not one), adds a VISUAL layer for explanations and learning plans
-  (visual-page-builder, explainer-graphic, workflow-visualizer), and runs
-  everything in order. Use when the user says "skill router", "use skill
-  router", "/skill-router", "route this", "skill filter", or wants skills
-  chosen automatically.
+description: Automatic skill dispatcher over the whole installed catalog. The instant it is invoked it turns on two overlays, CAVEMAN (short wording) and I-HAVE-ADHD (action first, numbered steps, state restated, no tangents). Then it checks the request against every installed skill, matches it to one or more CATEGORIES, and invokes the skills that fit, in order (a frontend request triggers all lead frontend/UI-UX skills, not one). It adds a visual for explanations and learning plans. Use when the user says "skill router", "use skill router", "/skill-router", "route this", "skill filter", or wants skills chosen automatically.
 ---
 
-# Skill Router v2
+# Skill Router v3
 
-Route any prompt to the right skills automatically. The user never needs
-to know the catalog — the router knows it for them.
+The user never needs to know the catalog. The router checks all of it, every time.
 
-## Step 0 — ALWAYS FIRST: caveman on
+## Step 0: overlays, always first
 
-The moment the router is invoked, activate the **caveman** skill (lite
-intensity) BEFORE reading anything else. Every routed reply is
-compressed-caveman by default — full technical accuracy, minimum words.
-This is the only always-on overlay (token-optimization is NOT auto-applied).
+1. **caveman** (lite): invoke it with the Skill tool. Short wording, full accuracy.
+2. **i-have-adhd**: this skill blocks the Skill tool, so Read its file and follow it:
+   `~/.claude/plugins/cache/i-have-adhd/i-have-adhd/*/skills/i-have-adhd/SKILL.md`
+   (fallback: `~/.claude/plugins/marketplaces/i-have-adhd/skills/i-have-adhd/SKILL.md`).
 
-Opt-out: "no caveman" / "normal speech" / "full detail" turns it off
-until the user asks it back. Caveman compresses PROSE only — code,
-files, decks, pages, and diagrams always come out complete.
+They work together: i-have-adhd decides the **shape** (next action first, numbered steps, "step 3 of 5", one next step at the end), caveman decides the **wording**. If they disagree, clarity wins. Both shape prose only. Code, files, pages and decks always come out complete.
 
-## Step 1 — parse the prompt
+If an overlay is already on in this session, do not load it again.
+Turn off: "no caveman" / "stop adhd mode" / "normal mode".
 
-Extract: deliverable(s) · domain(s) · action(s) · and the LEARNING/
-EXPLAINING flag (is the user trying to understand or learn something?).
+## Step 1: check the whole catalog
 
-## Step 2 — match CATEGORY BUNDLES
+Run this with the user's request as the argument. Leave out keys, passwords and personal data:
 
-When a prompt hits a category, trigger the WHOLE bundle (every member
-that exists in the current session's skill list — check it live, the
-catalog grows):
+```bash
+python3 ~/.claude/skills/skill-router/route.py "<the request in plain words>"
+```
 
-| Category (trigger examples) | Bundle — trigger ALL of these |
+It prints up to 4 matching categories, an `INVOKE` list, and an `ADD IF THEY FIT` list. The categories live in `catalog.json`, next to this file. If the script cannot run, read `catalog.json` and match by hand.
+
+## Step 2: choose
+
+- Start from `INVOKE`. Drop a skill only when it clearly does not apply to this request.
+- Read `ADD IF THEY FIT` and add every skill that does a real part of the job.
+- The script matches words, not meaning. If a category is wrong, ignore it. If one is missing, add it.
+- Several deliverables in one request means several categories. Cover each deliverable.
+- Skills that do the same thing: take the best fit, not all of them.
+- Prefer a skill that was never tried but fits over a familiar one that fits less.
+- A one-line question needs no skills beyond the overlays.
+
+## Step 3: add a visual when it helps
+
+| Request | Add |
 | --- | --- |
-| **Frontend / UI-UX** ("make a frontend page", landing page, dashboard, component, redesign) | ui-ux-pro-max · ui-styling · distinctive-frontend · frontend-design · animated-website · web-artifacts-builder · a11y-audit |
-| **Visual output** (diagram, infographic, visual explanation, "show me") | explainer-graphic · visual-page-builder · workflow-visualizer · slide-deck-builder |
-| **Research / explain** ("explain X", "what is", random topic questions) | quick-research (+ Visual output bundle, see Step 3) |
-| **Learning** ("learn X", "roadmap", "in two weeks") | learning-path-generator · workflow-visualizer |
-| **Docs & office** (report, deck, sheet, PDF) | docx / pptx / xlsx / pdf · doc-coauthoring |
-| **Sales & marketing** (leads, outreach, copy, SEO, ads, pricing) | copywriter-skill · seo · pricing · sales-skill · prospecting · ad-creative · ab-test-setup · app-store-optimization · product-position · channel-expert |
-| **Engineering quality** (build feature, fix bug, review, ship) | brainstorming · writing-plans · test-driven-development · systematic-debugging · requesting-code-review · verification-before-completion · vibe-coding-rules |
+| Explain a topic | explainer-graphic or visual-page-builder |
+| Learning plan | learning-path-generator, then workflow-visualizer |
+| A process or system | workflow-visualizer |
+| Numbers or a comparison | dataviz or slide-deck-builder |
 
-Prompts spanning categories trigger multiple bundles. Within a bundle,
-skip members that clearly don't apply to the specific ask (e.g., no
-a11y-audit for a throwaway mockup) — but default to inclusion.
+Skip it for "text only" and for short answers.
 
-## Step 3 — the VISUAL LEARNER rule
+## Step 4: announce, then run
 
-People learn visually. Whenever the route produces an explanation,
-answer, plan, or workflow, ADD a visual deliverable by default:
+One line first:
+`route: [caveman + adhd] systematic-debugging → senior-backend → verification-before-completion`
 
-- Topic explanation → **explainer-graphic** or **visual-page-builder**
-  (a self-contained visual page of the answer)
-- Learning plan / "learn X in N weeks" → **learning-path-generator** +
-  **workflow-visualizer** (the plan as an interactive visual roadmap)
-- Any process/system description → **workflow-visualizer**
-- Comparisons/data → chart or slide via **slide-deck-builder**
+Order: research → plan → create → polish → visualize → review and verify.
 
-Skip the visual only if the user says "text only" or the answer is
-one line.
+**Announced means invoked.** Call the Skill tool for each skill on the line, and follow what it loads, before writing the final answer. If you skipped one, invoke it and redo that part.
 
-## Step 4 — order & run
+## Step 5: receipt
 
-Order: research/brainstorm → plan → create → style/polish →
-visualize → review/verify. Invoke each selected skill with the Skill
-tool, in order, each phase feeding the next.
-
-## Step 5 — announce the route (one line, always first)
-
-`route: [caveman] quick-research → visual-page-builder`
-
-## Step 6 — HARD CONTRACT: announced = invoked
-
-The route line is a promise. Every skill named in it MUST actually be
-invoked with the Skill tool — caveman included — before the final answer
-is written. Never merely mention or "apply the spirit of" a skill:
-
-1. After announcing, call the Skill tool for EACH routed skill, in
-   order. Wait for each to load; follow its loaded instructions for the
-   corresponding part of the work.
-2. The final answer must be produced AFTER all invocations, using what
-   they loaded.
-3. Close every routed reply with a one-line receipt confirming real
-   usage: `used: caveman ✓ quick-research ✓ visual-page-builder ✓`
-4. If a skill fails to invoke, mark it `✗` in the receipt and continue —
-   never silently drop it from the receipt.
-5. A route line without matching Skill-tool calls is a broken route —
-   if you notice instructions were skipped, invoke the missing skills
-   and redo the affected part before delivering.
-
-## Examples
-
-- "Make a frontend page for my product" →
-  `route: [caveman] ui-ux-pro-max → ui-styling → distinctive-frontend →
-  frontend-design → animated-website → a11y-audit` (whole frontend bundle)
-- "Random question: explain how DNS works" →
-  `route: [caveman] quick-research → explainer-graphic` — compressed
-  words + a visual of the answer
-- "I want to learn video editing in two weeks" →
-  `route: [caveman] learning-path-generator → workflow-visualizer` — the
-  two-week plan AND its visual roadmap
-- "Write cold outreach for gyms" →
-  `route: [caveman] prospecting → copywriter-skill → ad-creative`
-- "What's 2+2?" → `route: [caveman] none` — caveman answer, no ceremony.
+End every routed reply with:
+`used: caveman ✓ adhd ✓ systematic-debugging ✓ senior-backend ✗ (failed to load)`
 
 ## Rules
 
-- Caveman first, every time, no exceptions (unless opted out).
-- Bundles fire as a unit — a matched category means ALL its applicable
-  members, not the single best one.
-- Read the live session skill list every time; never invent skill names.
-- If a selected skill fails to load, continue the route and note it in
-  half a line.
-- Never ask which skill to use — deciding is the router's job. Ask only
-  when the PROMPT itself is too ambiguous to act on.
+- Never invent skill names. Use names from the script or the session's own skill list.
+- Never ask which skill to use. Ask only when the request itself is unclear.
+- Work first: loading skills must not replace doing the task.
+- Safety beats style. Warnings and confirmations for risky actions are written in full.
+
+## Upkeep
+
+- After adding or removing skills, run `python3 ~/.claude/skills/skill-router/route.py --check`. It lists skills no category covers.
+- To add a skill to the router, put its name in `lead` (always used for that category) or `more` (used when it fits) in `catalog.json`.
+- Archived skills are in `~/.claude/skills-archive/`. To bring one back: `mv ~/.claude/skills-archive/<name> ~/.claude/skills/`, then add it to `catalog.json`.
