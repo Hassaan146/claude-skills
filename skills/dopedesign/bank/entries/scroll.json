@@ -1,0 +1,132 @@
+{
+  "slot": "scroll",
+  "question": "How does scrolling feel and what rides on it?",
+  "entries": [
+    {
+      "id": "scroll.glide",
+      "name": "Weighted glide",
+      "summary": "Scrolling has inertia: the page keeps moving for about a second after the wheel stops and eases to rest.",
+      "how": "Lenis on gsap.ticker, lerp 0.08-0.1 (~1s settle) or duration 1.1-1.2; time-based so 144 Hz screens are not faster.",
+      "tags": [
+        "scroll",
+        "lenis"
+      ],
+      "fits": [
+        "agency-studio",
+        "portfolio",
+        "fashion-beauty",
+        "saas",
+        "web3-crypto",
+        "product-launch",
+        "ai-product",
+        "wellness",
+        "brand-identity",
+        "event",
+        "food-drink",
+        "ecommerce-d2c",
+        "editorial",
+        "fintech",
+        "mobile-app",
+        "education-culture",
+        "game-entertainment"
+      ],
+      "conflicts": [
+        {
+          "id": "scroll.native",
+          "why": "one scroll feel per site"
+        }
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "scroll.native",
+      "name": "Native scroll, designed",
+      "summary": "The browser's own scroll, untouched, for pages that are read (long articles, docs, shops) or must feel instant; the motion lives in what enters, not in the scroll itself.",
+      "how": "No smooth-scroll library; scroll-driven CSS animations (animation-timeline: view()) or ScrollTrigger without scrub for entries.",
+      "tags": [
+        "scroll"
+      ],
+      "fits": [
+        "editorial",
+        "education-culture",
+        "ecommerce-d2c",
+        "saas",
+        "fintech"
+      ],
+      "conflicts": [
+        {
+          "id": "scroll.glide",
+          "why": "one scroll feel per site"
+        }
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "scroll.pinned-chapters",
+      "name": "Pinned stage, changing chapters",
+      "summary": "One stage holds the screen while you scroll and its contents change chapter by chapter (a phone whose screen and label change, a wordmark that breaks into the work).",
+      "how": "position: sticky stage 1 screen tall inside a section 4-8 screens tall; chapter labels crossfade (300-500ms) while the object stays; progress tied to scroll (scrub) or snapped per chapter. Pin the product and swap its features, or hold a story stage for ~3 screens.",
+      "tags": [
+        "scroll",
+        "pin",
+        "chapters"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "mobile-app",
+        "ai-product",
+        "product-launch",
+        "agency-studio",
+        "wellness"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "scroll.progress-marker",
+      "name": "A marker that rides the page",
+      "summary": "One small mark (a dot, a letter, a line) travels down the left edge with you, showing where you are and which chapter you are in.",
+      "how": "A sticky 'letter rider' column on the left, the dot moving with scroll progress and snapping to chapter starts (spring, 400ms). A bottom dock shows the current section name. Keep it under 12px and in the ink colour.",
+      "tags": [
+        "scroll",
+        "progress",
+        "detail"
+      ],
+      "fits": [
+        "portfolio",
+        "editorial",
+        "saas",
+        "education-culture",
+        "agency-studio"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "scroll.infinite-field",
+      "name": "Infinite drag field",
+      "summary": "The work sits on an endless grid you drag or scroll in any direction; it wraps around, and pieces bend or tilt with the speed of the drag.",
+      "how": "Full-screen 2D canvas grid that wraps, inertia on release (decay ~0.92 per frame), velocity skew; hovering a tile brings its title up; click zooms into the project. The gallery can also stay fixed and swap with filters. The grid follows the pointer with 0.22s power2.out tweens on x/y.",
+      "tags": [
+        "scroll",
+        "drag",
+        "grid",
+        "canvas"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "fashion-beauty",
+        "ecommerce-d2c"
+      ],
+      "pairs": [
+        "move.collection-world"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    }
+  ]
+}

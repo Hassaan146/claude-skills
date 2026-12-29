@@ -1,0 +1,246 @@
+{
+  "slot": "transition",
+  "question": "How page changes move (none, heading lift + wipe, shared-element morph)",
+  "entries": [
+    {
+      "id": "transition.ring-burst",
+      "name": "Concentric ring burst",
+      "summary": "A full-screen burst of concentric colour rings grows from the centre to carry the page from one section to the next.",
+      "how": "Scrubbed scale of 5-7 nested circles in the brand gradient, 1 to 1.5 screens of scroll.",
+      "tags": [
+        "section",
+        "colour",
+        "scroll"
+      ],
+      "fits": [
+        "agency-studio",
+        "brand-identity",
+        "event"
+      ],
+      "confidence": "provisional",
+      "status": "candidate"
+    },
+    {
+      "id": "transition.heading-wipe",
+      "name": "Heading lift and wipe",
+      "summary": "The outgoing heading lifts out while an accent panel wipes, then the new heading arrives by line.",
+      "tags": [
+        "page",
+        "wipe"
+      ],
+      "fits": [
+        "fashion-beauty",
+        "portfolio",
+        "agency-studio"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "transition.mosaic",
+      "name": "Mosaic dissolve",
+      "summary": "A section hands over to the next by breaking into a grid of coloured tiles that cascade in, cover the screen and fall away to reveal the next scene underneath.",
+      "how": "The chrome wordmark shatters into ~12x8 gradient tiles (sizes vary), which fill the screen in a diagonal cascade over ~1.2s of scroll (scrub), then clear row by row onto the white work list. Tiles carry the brand gradient, so the cut feels like the mark turning into the page.",
+      "tags": [
+        "transition",
+        "tiles",
+        "scroll",
+        "colour"
+      ],
+      "fits": [
+        "agency-studio",
+        "brand-identity",
+        "event",
+        "portfolio"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "transition.screen-to-device",
+      "name": "Screen becomes the device",
+      "summary": "As you scroll, the full-screen scene shrinks and bends into the screen of a phone (or laptop), and the page carries on inside the product.",
+      "how": "A full-bleed WebGL scene scales down while its corners round to the device radius and a phone frame fades up around it (scrub over ~1.5 screens, power2.inOut), then holds; the next chapter plays inside the phone. Shared-element thinking: the same pixels, never a cut. The intro lines arrive with blur 14px to 0, y 10px, 1386ms power3.out, 80ms stagger; figure labels fade in 305ms circ.out, 36ms stagger.",
+      "tags": [
+        "transition",
+        "device",
+        "scroll",
+        "continuity"
+      ],
+      "fits": [
+        "wellness",
+        "mobile-app",
+        "saas",
+        "ai-product",
+        "fintech"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "transition.page-peel",
+      "name": "Page peel",
+      "summary": "Changing page, the current page curls up from a corner like paper and peels away to show the next one beneath.",
+      "how": "A full-screen WebGL `peel-canvas` renders a screenshot of the page as a plane and curls it (cylinder deformation) from the corner over 700-900ms (power3.inOut); the new route is already mounted underneath. Fallback: a clip-path diagonal wipe.",
+      "tags": [
+        "transition",
+        "page",
+        "webgl"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "editorial",
+        "brand-identity"
+      ],
+      "confidence": "provisional",
+      "status": "candidate"
+    },
+    {
+      "id": "transition.crumple",
+      "name": "Crumple reveal",
+      "summary": "The intro or a section is crumpled away like paper or torn, showing the film or scene underneath.",
+      "how": "After the wordmark, the screen tears into a crumpled surface and opens on the first film (~2s). Build as a displacement map animated on a WebGL plane, or a pre-rendered alpha video over the page.",
+      "tags": [
+        "transition",
+        "intro",
+        "paper"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "fashion-beauty",
+        "event"
+      ],
+      "confidence": "provisional",
+      "status": "candidate"
+    },
+    {
+      "id": "transition.pull-in",
+      "name": "Pull to centre with depth",
+      "summary": "The next section's elements fly in from the edges and from behind the camera, converge on the centre and settle into place while the outgoing section recedes.",
+      "how": "Pinned ScrollTrigger timeline, perspective 1200px: incoming items from z -800, rotationY ±25, edge x/y to 0 on power3.out, stagger 0.04 from edges; outgoing scale 0.85 and dims; motion blur on the incoming items (references/transitions.md).",
+      "tags": [
+        "section",
+        "scroll",
+        "depth"
+      ],
+      "fits": [
+        "agency-studio",
+        "ai-product",
+        "brand-identity",
+        "ecommerce-d2c",
+        "editorial",
+        "event",
+        "fashion-beauty",
+        "fintech",
+        "food-drink",
+        "game-entertainment",
+        "mobile-app",
+        "portfolio",
+        "product-launch",
+        "saas",
+        "web3-crypto",
+        "wellness",
+        "education-culture"
+      ],
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "transition.zoom-through",
+      "name": "Zoom into a character",
+      "summary": "The camera dives into one letter, the logo's counter or an object, and its inside becomes the next section.",
+      "how": "Pin; scale the glyph span 1 to 40-80 on power2.in from the counter's centre (swap to an SVG path before 10x); the next section grows from the same point with clip-path circle().",
+      "tags": [
+        "section",
+        "scroll",
+        "type"
+      ],
+      "fits": [
+        "agency-studio",
+        "ai-product",
+        "brand-identity",
+        "ecommerce-d2c",
+        "editorial",
+        "event",
+        "fashion-beauty",
+        "fintech",
+        "food-drink",
+        "game-entertainment",
+        "mobile-app",
+        "portfolio",
+        "product-launch",
+        "saas",
+        "web3-crypto",
+        "wellness",
+        "education-culture"
+      ],
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "transition.fold-flip",
+      "name": "Fractional flip to the next screen",
+      "summary": "The screen tips over a fraction at a time as you scroll, like a page or card, revealing the next section on its back or behind it.",
+      "how": "perspective 1600px, transform-origin bottom; scrub rotationX 0 to -90 while the next comes from 90 to 0; shade the turning face by angle; never past the mirrored angle.",
+      "tags": [
+        "section",
+        "scroll",
+        "depth"
+      ],
+      "fits": [
+        "agency-studio",
+        "ai-product",
+        "brand-identity",
+        "ecommerce-d2c",
+        "editorial",
+        "event",
+        "fashion-beauty",
+        "fintech",
+        "food-drink",
+        "game-entertainment",
+        "mobile-app",
+        "portfolio",
+        "product-launch",
+        "saas",
+        "web3-crypto",
+        "wellness",
+        "education-culture"
+      ],
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "transition.shared",
+      "name": "Shared element handover",
+      "summary": "An image or word from this section grows into the next section's hero.",
+      "how": "GSAP Flip: getState, move the node, Flip.from(state, {duration: 1, ease: 'power3.inOut', absolute: true}).",
+      "tags": [
+        "section",
+        "scroll"
+      ],
+      "fits": [
+        "agency-studio",
+        "ai-product",
+        "brand-identity",
+        "ecommerce-d2c",
+        "editorial",
+        "event",
+        "fashion-beauty",
+        "fintech",
+        "food-drink",
+        "game-entertainment",
+        "mobile-app",
+        "portfolio",
+        "product-launch",
+        "saas",
+        "web3-crypto",
+        "wellness",
+        "education-culture"
+      ],
+      "confidence": "high",
+      "status": "candidate"
+    }
+  ]
+}

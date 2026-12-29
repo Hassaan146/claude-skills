@@ -1,0 +1,302 @@
+{
+  "slot": "layout",
+  "question": "The page structure: how the first screen is composed and how the body runs",
+  "entries": [
+    {
+      "id": "layout.one-idea-per-screen",
+      "name": "One idea per screen",
+      "summary": "Each screen says one thing in very large type with one picture or object; you scroll through statements, not through sections of cards.",
+      "how": "158-175px Tomato Grotesk lines, one per screen, with a video or Lottie beside it. 6-10 screens. Each screen's entry is different (rule 2).",
+      "tags": [
+        "layout",
+        "big-type"
+      ],
+      "fits": [
+        "saas",
+        "web3-crypto",
+        "fintech",
+        "ai-product",
+        "mobile-app"
+      ],
+      "pairs": [
+        "move.big-text-low-load"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "layout.pinned-stage",
+      "name": "Pinned stage",
+      "summary": "One object holds the centre of the screen for several screens while the story changes around it.",
+      "how": "See scroll.pinned-chapters for the scroll mechanics. The object is the product (a phone, a badge, an app window) and the copy changes beside it.",
+      "tags": [
+        "layout",
+        "pin"
+      ],
+      "fits": [
+        "saas",
+        "mobile-app",
+        "fintech",
+        "product-launch",
+        "wellness"
+      ],
+      "pairs": [
+        "scroll.pinned-chapters"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "layout.sub-sites",
+      "name": "Sub-sites of equal weight",
+      "summary": "The home page is a list of drops or projects, and each one opens into its own small site with its own look, not a template product page.",
+      "how": "A numbered index in its own mono face (only where the mono is the brand's identity; elsewhere rule 14 holds), each item a different world. Build each sub-page from its own bank combination.",
+      "tags": [
+        "layout",
+        "index",
+        "world"
+      ],
+      "fits": [
+        "ecommerce-d2c",
+        "agency-studio",
+        "portfolio",
+        "fashion-beauty"
+      ],
+      "pairs": [
+        "move.collection-world"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.one-ratio",
+      "name": "Everything in one ratio",
+      "summary": "Every image and block on the page shares one aspect ratio, so scrolling reads as a calm sequence of frames.",
+      "how": "Frames all at one ratio between corner-anchored type. Pick 4:5 or 3:2 for the whole page; crops are art-directed, never letterboxed.",
+      "tags": [
+        "layout",
+        "ratio",
+        "calm"
+      ],
+      "fits": [
+        "food-drink",
+        "editorial",
+        "fashion-beauty",
+        "wellness",
+        "portfolio"
+      ],
+      "pairs": [
+        "hero.corner-anchored"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.long-story",
+      "name": "One long story",
+      "summary": "The page is a single illustrated or filmed story many screens long (20 to 50), scrubbed by scroll, with a link to read it without animation.",
+      "how": "52,000px page, a sticky WebGL stage, GSAP ScrollTrigger, a 'Read the story without animation' skip link at the top. Chapters change the ground colour.",
+      "tags": [
+        "layout",
+        "story",
+        "scrub"
+      ],
+      "fits": [
+        "portfolio",
+        "editorial",
+        "education-culture",
+        "brand-identity"
+      ],
+      "pairs": [
+        "move.one-character-story"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.media-panel",
+      "name": "Media player at the side",
+      "summary": "A panel at one side plays the studio's reel or a playlist while you browse; it can be closed with Esc.",
+      "how": "A fixed 360px side panel with a media grid and a player ('esc to close'). Or a 'now playing' overlay video with unmute. Sound off by default.",
+      "tags": [
+        "layout",
+        "video",
+        "panel"
+      ],
+      "fits": [
+        "agency-studio",
+        "portfolio",
+        "event",
+        "editorial"
+      ],
+      "confidence": "provisional",
+      "status": "candidate"
+    },
+    {
+      "id": "layout.demo-stage",
+      "name": "Centred demo stage",
+      "summary": "Headline and one button centred, then a large stage with the real product UI working (scripted cursor or a short real capture); two or three scenes of the product at different scales.",
+      "tags": [
+        "layout"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "mobile-app"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.sticky-split",
+      "name": "Sticky split",
+      "summary": "Two columns from the first screen: the product UI pinned on one side, short paragraphs scrolling on the other; each paragraph changes the UI's state. No full-width hero image.",
+      "tags": [
+        "layout"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "ai-product"
+      ],
+      "pairs": [
+        "nav.side-rail"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.chapters",
+      "name": "Colour chapters",
+      "summary": "The page is four or five numbered chapters, each a full-height ground of its own colour with one job of the product at one scale. Works with fields or stack frames.",
+      "tags": [
+        "layout"
+      ],
+      "fits": [
+        "saas",
+        "product-launch",
+        "education-culture"
+      ],
+      "pairs": [
+        "frame.fields",
+        "frame.stack"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.long-read",
+      "name": "Launch essay",
+      "summary": "Reads like a well-set launch post: a big opening paragraph instead of a slogan, product screens inset as wide figures with captions, pull quotes from real users, one price at the end.",
+      "tags": [
+        "layout"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "editorial",
+        "product-launch"
+      ],
+      "pairs": [
+        "frame.paper",
+        "nav.corners"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.console-first",
+      "name": "Console first",
+      "summary": "The first screen is a working terminal or editor the visitor can type into (or a real recorded session); the page continues as the output of that run. Dev tools and APIs only; monospace only inside the console (rule 14).",
+      "tags": [
+        "layout"
+      ],
+      "fits": [
+        "saas",
+        "ai-product"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.docs-index",
+      "name": "Docs-like index",
+      "summary": "One dense, beautifully typeset page: a section index on the left, content on the right, real code and tables inline. Feels like the product's best docs page, not a marketing site.",
+      "tags": [
+        "layout"
+      ],
+      "fits": [
+        "saas",
+        "fintech"
+      ],
+      "pairs": [
+        "nav.side-rail",
+        "frame.grid"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.before-after",
+      "name": "Before and after",
+      "summary": "The page argues by comparison: each scene shows the old way and the way with the product, split by a scrubbed or draggable divider, or a toggle that flips the whole scene.",
+      "tags": [
+        "layout"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "fintech"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.use-case-switch",
+      "name": "Use-case switcher",
+      "summary": "A short hero, then one big segmented control (roles, jobs or integrations) that swaps the whole product stage and its copy; the rest of the page stays short.",
+      "tags": [
+        "layout"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "ai-product",
+        "mobile-app"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.big-numbers",
+      "name": "Proof in the product's numbers",
+      "summary": "Each section is led by one real figure from the product at display size (latency, rows, minutes saved) with the UI that makes it under it. Real or clearly sample data only; never a stat strip of three.",
+      "tags": [
+        "layout"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "ai-product",
+        "product-launch"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "layout.object-to-interface",
+      "name": "Object becomes interface",
+      "summary": "apple-style.md: a machined object from the product's data turns and lands on the real app screen; one idea per screen. Only when the brief asks for an Apple look (--apple).",
+      "tags": [
+        "layout"
+      ],
+      "fits": [
+        "saas",
+        "product-launch"
+      ],
+      "opt_in": "apple",
+      "confidence": "provisional",
+      "status": "active"
+    }
+  ]
+}

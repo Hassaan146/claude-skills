@@ -1,0 +1,236 @@
+{
+  "slot": "hero",
+  "question": "How is the first screen composed?",
+  "entries": [
+    {
+      "id": "hero.mark-being-made",
+      "name": "The mark being made",
+      "summary": "The first screen is the brand's own wordmark or object, shown mid-edit: vector handles, a selection box and a cursor working on it, then it turns solid and the page begins.",
+      "how": "SVG or WebGL wordmark; selection box and bezier handles drawn as DOM over it; a fake cursor on a GSAP timeline drags one handle (600-900ms, power3.inOut), the box snaps off, the mark fills with its material. Chrome letters can come from WebGL canvases and SVG displacement filters; a 12px difference-blend dot follows the pointer at ~150ms lag. Reduced motion: the finished mark.",
+      "tags": [
+        "hero",
+        "design-tool",
+        "wordmark",
+        "cursor"
+      ],
+      "fits": [
+        "agency-studio",
+        "portfolio",
+        "brand-identity",
+        "saas"
+      ],
+      "pairs": [
+        "move.design-tool-hero",
+        "cursor.dot-lag"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "hero.giant-wordmark",
+      "name": "Giant wordmark with work around it",
+      "summary": "The brand's name set enormous in the centre (a fifth of the screen tall or more), with a few real photos or clips scattered around and drifting slowly, overlapping the letters.",
+      "how": "KH Teka 500 at 288px, letter-spacing -7% (-20px), line-height 1. Four to six media pieces placed off-grid, each drifting 10-30px with the pointer (quickTo 0.6s) and settling with a slight tilt of the photo itself (an image tilting, never a text tag: rule 0b). Swup page transitions; Lenis. On scroll the wordmark swaps to the next word ('casting') in a second colour. Wordmark letters spring in from zero size, 270-530ms, ~12-14% overshoot, 48-128ms stagger.",
+      "tags": [
+        "hero",
+        "type",
+        "wordmark",
+        "photos"
+      ],
+      "fits": [
+        "agency-studio",
+        "portfolio",
+        "event",
+        "brand-identity",
+        "food-drink"
+      ],
+      "pairs": [
+        "type.big-grotesk",
+        "pattern.image-tilt"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "hero.names-over-video",
+      "name": "Names over moving pictures",
+      "summary": "Four to six big names or project titles in one line or column; hovering (or an auto-cycle) crossfades a full-bleed video of that work behind them.",
+      "how": "Hover crossfade ~330ms power2.out on the video layer, caption swap ~200ms; videos preloaded, muted, inline; idle auto-advance every 4-6s; Lenis; a short intro (black, cloud video with the wordmark wiping up, a crumple transition into the first film). Phones: tap cycles. Hover crossfades the film in ~330-340ms power2.out; the outgoing caption leaves in ~200ms.",
+      "tags": [
+        "hero",
+        "video",
+        "index"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "fashion-beauty",
+        "event"
+      ],
+      "pairs": [
+        "pattern.names-over-video",
+        "footer.index"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "hero.demo-centre",
+      "name": "One line, then the product playing",
+      "summary": "A short plain headline and one button, and right under it, centred and large, the product working in a real recorded or rebuilt demo that plays on its own.",
+      "how": "Headline 40px, one CTA, demo video centred at ~60% width on a painted landscape ground. Or the app window stays pinned while features change around it (Lenis, WebGL feature loops). The demo loops in 8-15s with no cuts; it pauses off screen.",
+      "tags": [
+        "hero",
+        "demo",
+        "product"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "mobile-app",
+        "product-launch"
+      ],
+      "pairs": [
+        "pattern.cursor-demo",
+        "footer.live-demo"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "hero.statement-with-symbols",
+      "name": "The statement is the hero",
+      "summary": "No image: one long sentence about the company set huge (150px or more), filling the screen, with coloured shapes, icons or client logos set inside the letters and between words.",
+      "how": "Helvetica Bold ~157px, tight leading, flat primary shapes replacing counters and dots (an o becomes a circle, an i's dot a square), the ® kept. Or 'I build [icon] prototypes, shape [icon] interfaces' with app-icon chips at cap height that swap on hover. Shapes may wobble or swap on hover; never tilted at rest.",
+      "tags": [
+        "hero",
+        "type",
+        "symbols"
+      ],
+      "fits": [
+        "agency-studio",
+        "portfolio",
+        "brand-identity",
+        "saas",
+        "web3-crypto"
+      ],
+      "pairs": [
+        "move.symbols-in-text",
+        "move.big-text-low-load"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "hero.reactive-type",
+      "name": "Headline that answers the pointer",
+      "summary": "The hero line reacts to the cursor letter by letter (weight, colour or a soft displacement) while a live prompt or demo sits under it.",
+      "how": "90px headline, letters shift colour and blur toward the brand orange near the pointer through SVG turbulence and blend modes (overlay, plus-lighter); prompt chips under it. Keep the reading text sharp at rest (rule 12) and no glowing copy behind (rule 0d).",
+      "tags": [
+        "hero",
+        "pointer",
+        "type"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "brand-identity"
+      ],
+      "pairs": [
+        "pattern.reactive-headline"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "hero.logo-flanked",
+      "name": "Big logo in the middle, pictures at its sides",
+      "summary": "A section where the brand mark sits huge and centred, with images or product screens on both sides that slide in toward it (or away) as you scroll.",
+      "how": "Centred mark at ~30-40% of the width; two columns of images either side translate on scroll at different rates (scrub, 0.6-1.2 screens), converging on the mark, then holding. Works as the hero or as the chapter that resets the page.",
+      "tags": [
+        "hero",
+        "logo",
+        "scroll",
+        "symmetry"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "ai-product",
+        "brand-identity"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "hero.corner-anchored",
+      "name": "Corner-anchored type",
+      "summary": "The name splits across the screen: one half huge in the top-left corner, the other huge in the bottom-right, with the content scrolling between them in frames that all share one aspect ratio.",
+      "how": "Two fixed display words in opposite corners; images and text blocks in the middle all at one ratio (e.g. 4:5), so the page reads as a calm sequence while scrolling. Use a sans or the brand's own wordmark (rule 0c bans the high-contrast serif the site uses).",
+      "tags": [
+        "hero",
+        "layout",
+        "type",
+        "fixed"
+      ],
+      "fits": [
+        "food-drink",
+        "editorial",
+        "fashion-beauty",
+        "agency-studio"
+      ],
+      "pairs": [
+        "layout.one-ratio"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "hero.blob-type",
+      "name": "Type that forms out of liquid",
+      "summary": "The headline is not set, it forms: blobs deform and merge until they become the letters, over a slowly moving liquid background.",
+      "how": "Text rendered into a WebGL texture, a metaball or SDF field pulls particles of the field into glyph shapes (1.2-2s, expo.out), with a liquid displacement pass behind. Cheaper: SVG gooey filter (feGaussianBlur + feColorMatrix alpha threshold) on scaled circles that tween into letter paths. Ends crisp; no glow (rule 0d).",
+      "tags": [
+        "hero",
+        "type",
+        "liquid",
+        "webgl"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "brand-identity",
+        "ai-product"
+      ],
+      "pairs": [
+        "voice.liquid",
+        "pattern.liquid-field"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "hero.lit-object",
+      "name": "The product, lit like a studio shot",
+      "summary": "A single real product on a calm ground, lit like a photo studio, big enough to be the whole first screen; the copy is small and the object does the talking.",
+      "how": "Real photography or a pre-rendered sequence; scroll turns or reveals it (image sequence on a canvas, 60-120 frames) or the light sweeps across it. See `3d-product.md` when it is truly 3D.",
+      "tags": [
+        "hero",
+        "product",
+        "photo"
+      ],
+      "fits": [
+        "product-launch",
+        "ecommerce-d2c",
+        "wellness",
+        "game-entertainment"
+      ],
+      "pairs": [
+        "move.studio-photo",
+        "signature.take-apart"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    }
+  ]
+}

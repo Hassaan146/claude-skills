@@ -1,0 +1,269 @@
+{
+  "slot": "nav",
+  "question": "How navigation sits and moves (top bar, corners, side rail, menu sheet, in-hero, dock, glossy bar, floating pill)",
+  "entries": [
+    {
+      "id": "nav.glossy-bar",
+      "name": "Glossy bar with symbols",
+      "summary": "A full-width or segmented glossy pill bar with a small colourful icon per item; sits at the top, not floating.",
+      "tags": [
+        "nav",
+        "gloss",
+        "icons"
+      ],
+      "fits": [
+        "saas",
+        "mobile-app",
+        "ai-product",
+        "product-launch"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.floating-pill",
+      "name": "Floating island pill",
+      "summary": "A centred floating island pill. Rare: never the default, never twice in a row; picked at a fifth of the weight unless the brief asks for an Apple look (--apple).",
+      "tags": [
+        "nav",
+        "pill"
+      ],
+      "fits": [
+        "saas",
+        "mobile-app",
+        "product-launch",
+        "ai-product"
+      ],
+      "confidence": "provisional",
+      "status": "active",
+      "rare": true
+    },
+    {
+      "id": "nav.dock",
+      "name": "Bottom dock",
+      "summary": "A small toolbar docked at the bottom centre (menu, cursor, theme, contact), like an app or design tool.",
+      "tags": [
+        "nav",
+        "dock"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "saas",
+        "mobile-app",
+        "ai-product"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.bottom-bar",
+      "name": "Bottom bar",
+      "summary": "All the navigation sits in one bar at the bottom centre of the screen, on a frosted strip, with the logo and time at the top edge instead.",
+      "how": "Fixed bottom bar ~505x49 with every link, backdrop blur 10px; header at the top shows the local time ticking and language; difference blend so it reads on any ground. The whole header can also sit at the bottom. Phones keep it at the bottom (thumb reach).",
+      "tags": [
+        "nav",
+        "bottom",
+        "blur"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "editorial",
+        "fashion-beauty"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.goo-search",
+      "name": "Search bar that melts into shape",
+      "summary": "A small search or command bar at the bottom that stretches and melts (gooey) as it opens, grows suggestions out of itself and drips back when closed.",
+      "how": "SVG gooey filter (feGaussianBlur stdDeviation ~10 + feColorMatrix alpha 18 -7) on the bar and its child pills, so pills merge and separate as they move; open 450-600ms on a spring, close 300ms.",
+      "tags": [
+        "nav",
+        "search",
+        "goo",
+        "bottom"
+      ],
+      "fits": [
+        "portfolio",
+        "saas",
+        "ai-product",
+        "agency-studio"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.hide-show",
+      "name": "Bar that steps aside",
+      "summary": "A plain top bar that slides away as you scroll down and comes back the moment you scroll up, so the page has the whole screen while reading.",
+      "how": "Translate the header -100% on downward scroll past 80px, back on upward scroll, 350-450ms on (0.32,0.72,0,1). Add one move of its own (a difference blend, a colour change per section) so it is not a template header.",
+      "tags": [
+        "nav",
+        "scroll"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "web3-crypto",
+        "portfolio",
+        "editorial",
+        "agency-studio"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.difference",
+      "name": "Nav in difference blend",
+      "summary": "Minimal corner labels (name, a few links, a clock) in mix-blend-mode difference, so they invert over every photo and colour and never need a bar behind them.",
+      "how": "Fixed labels at the four corners or top edge, `mix-blend-mode: difference`, white text. Hover: roll or underline-draw.",
+      "tags": [
+        "nav",
+        "corners",
+        "blend"
+      ],
+      "fits": [
+        "fashion-beauty",
+        "portfolio",
+        "agency-studio",
+        "wellness"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.side-index",
+      "name": "Side index",
+      "summary": "A narrow column on the left holds the whole site as a numbered index (I. services, II. store), like the contents page of a book; the page scrolls beside it.",
+      "how": "Fixed 200px column, roman-numeral sections, small text face; the active item marks itself as you scroll (a dot or underline that travels, 300ms).",
+      "tags": [
+        "nav",
+        "index",
+        "bookish"
+      ],
+      "fits": [
+        "editorial",
+        "education-culture",
+        "food-drink",
+        "agency-studio"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.top-bar",
+      "name": "Plain top bar",
+      "summary": "Full-width bar on the page ground: mark left, a few links, one button right. Hides on scroll down, returns on scroll up; gains a solid ground once the hero is passed. No pill, no border box.",
+      "tags": [
+        "nav",
+        "bar",
+        "classic"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "ai-product",
+        "product-launch",
+        "ecommerce-d2c",
+        "education-culture"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.corners",
+      "name": "Corner labels",
+      "summary": "No bar at all: the mark in one corner, two or three links in the opposite one, set in the body size and scrolling away with the hero. One small fixed button (Start, Book) appears after the first screen.",
+      "tags": [
+        "nav",
+        "minimal",
+        "editorial"
+      ],
+      "fits": [
+        "saas",
+        "portfolio",
+        "agency-studio",
+        "editorial",
+        "fashion-beauty",
+        "event",
+        "ai-product",
+        "fintech"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.side-rail",
+      "name": "Side rail index",
+      "summary": "A narrow fixed rail on the left with the page sections as an index; the current one is marked as you scroll. Reads like good docs; suits long product pages.",
+      "tags": [
+        "nav",
+        "rail",
+        "index",
+        "docs"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "education-culture",
+        "editorial"
+      ],
+      "pairs": [
+        "layout.docs-index",
+        "layout.sticky-split"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.menu-sheet",
+      "name": "Menu button and sheet",
+      "summary": "Only the mark and one Menu button; the menu opens as a full-height sheet with big links and the main CTA. For pages with few routes and a strong first screen.",
+      "tags": [
+        "nav",
+        "menu",
+        "sheet"
+      ],
+      "fits": [
+        "saas",
+        "agency-studio",
+        "portfolio",
+        "product-launch",
+        "fashion-beauty",
+        "food-drink",
+        "ai-product",
+        "mobile-app"
+      ],
+      "pairs": [
+        "pattern.menu-morph"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "nav.in-hero",
+      "name": "Nav inside the hero",
+      "summary": "The links are part of the first screen's composition (under the headline, or as a line of the hero type) and do not stick; a compact bar fades in only after the hero, or never.",
+      "tags": [
+        "nav",
+        "hero",
+        "static"
+      ],
+      "fits": [
+        "saas",
+        "product-launch",
+        "portfolio",
+        "event",
+        "brand-identity",
+        "ai-product",
+        "mobile-app",
+        "fintech"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    }
+  ]
+}

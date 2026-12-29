@@ -36,6 +36,7 @@ It prints up to 4 matching categories, an `INVOKE` list, and an `ADD IF THEY FIT
 - The script matches words, not meaning. If a category is wrong, ignore it. If one is missing, add it.
 - Several deliverables in one request means several categories. Cover each deliverable.
 - Skills that do the same thing: take the best fit, not all of them.
+- **Anything people will look at** (a new site, landing page, portfolio, redesign, profile README): `dopedesign` sets the direction, even if the user does not name it. The other frontend skills help build and check it. For small fixes to an existing screen, skip it.
 - Prefer a skill that was never tried but fits over a familiar one that fits less.
 - A one-line question needs no skills beyond the overlays.
 

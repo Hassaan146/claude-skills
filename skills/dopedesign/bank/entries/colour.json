@@ -1,0 +1,85 @@
+{
+  "slot": "colour",
+  "question": "What is the colour rule?",
+  "entries": [
+    {
+      "id": "colour.saturated-fields",
+      "name": "Saturated colour fields",
+      "summary": "Whole screens in one strong colour with giant type on top; the ground changes colour per chapter.",
+      "how": "Hard cuts or a scrubbed crossfade between grounds; type in one ink.",
+      "tags": [
+        "colour",
+        "fields"
+      ],
+      "fits": [
+        "event",
+        "brand-identity",
+        "agency-studio",
+        "portfolio",
+        "fintech"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "colour.one-accent",
+      "name": "One accent on calm",
+      "summary": "A neutral ground and ink with exactly one accent colour used for the action and the moving thing.",
+      "how": "The accent marks the signature moment and the main button only.",
+      "tags": [
+        "colour",
+        "accent"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "fintech",
+        "mobile-app",
+        "portfolio",
+        "wellness"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "colour.brand-gradient",
+      "name": "The brand's own gradient",
+      "summary": "One gradient that belongs to the brand (rainbow, chrome, sunset) used as a material on a few objects and the payoff, never as a background wash.",
+      "how": "Gradient tiles, chrome letters, a full-spectrum footer. Broad bands with hard steps or a slow shader; never a soft glow (rule 0d).",
+      "tags": [
+        "colour",
+        "gradient"
+      ],
+      "fits": [
+        "agency-studio",
+        "web3-crypto",
+        "fintech",
+        "brand-identity",
+        "event"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "colour.per-item",
+      "name": "Colour per item",
+      "summary": "Each book, product or project brings its own colour, and the page takes it on as that item comes forward.",
+      "how": "A book, a story or a project tile brings its own ground. Crossfade the ground over 400-600ms or scrub it.",
+      "tags": [
+        "colour",
+        "per-item"
+      ],
+      "fits": [
+        "editorial",
+        "portfolio",
+        "ecommerce-d2c",
+        "food-drink"
+      ],
+      "pairs": [
+        "move.colour-per-item"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    }
+  ]
+}

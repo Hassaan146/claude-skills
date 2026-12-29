@@ -1,0 +1,217 @@
+{
+  "slot": "signature",
+  "question": "What shape does the one signature moment take? (A shape to start from; the moment itself must come from the brand's own object and verb.)",
+  "entries": [
+    {
+      "id": "signature.drop-pour",
+      "name": "Drop / pour",
+      "summary": "Something liquid falls slowly and lands on the page.",
+      "tags": [
+        "liquid",
+        "gravity"
+      ],
+      "fits": [
+        "food-drink",
+        "fashion-beauty",
+        "ecommerce-d2c"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "signature.unfold",
+      "name": "Unfold / unwrap",
+      "summary": "A label or package grows and unbends into the full-bleed hero.",
+      "tags": [
+        "packaging",
+        "heritage"
+      ],
+      "fits": [
+        "ecommerce-d2c",
+        "food-drink"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "signature.time-passes",
+      "name": "Time passes",
+      "summary": "The scene moves through a day (light, sky, a timeline) as you scroll.",
+      "tags": [
+        "scrub",
+        "light",
+        "rhythm"
+      ],
+      "fits": [
+        "wellness",
+        "education-culture",
+        "product-launch"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "signature.object-per-item",
+      "name": "Object per item, page recolours",
+      "summary": "Each item is an object; the page takes its colour as it comes forward.",
+      "tags": [
+        "catalogue",
+        "colour-per-item"
+      ],
+      "fits": [
+        "editorial",
+        "portfolio",
+        "ecommerce-d2c"
+      ],
+      "confidence": "high",
+      "status": "active"
+    },
+    {
+      "id": "signature.liquid-wipe",
+      "name": "Liquid wipe into a world",
+      "summary": "A colour drains away to reveal a small world underneath.",
+      "tags": [
+        "reveal",
+        "world"
+      ],
+      "fits": [
+        "education-culture"
+      ],
+      "confidence": "low",
+      "status": "active",
+      "loud": true
+    },
+    {
+      "id": "signature.fill-progress",
+      "name": "Fill as progress",
+      "summary": "The product fills with colour while the page loads or as you scroll.",
+      "tags": [
+        "loader",
+        "fill"
+      ],
+      "fits": [
+        "fashion-beauty",
+        "product-launch"
+      ],
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "signature.scramble-to-text",
+      "name": "Scramble to text",
+      "summary": "A headline line resolves out of glyph noise.",
+      "tags": [
+        "computed",
+        "glyph"
+      ],
+      "fits": [
+        "ai-product",
+        "saas",
+        "web3-crypto"
+      ],
+      "confidence": "low",
+      "status": "active",
+      "loud": true
+    },
+    {
+      "id": "signature.word-swap",
+      "name": "Word swap",
+      "summary": "The last word of the headline swaps letter by letter between names.",
+      "tags": [
+        "headline",
+        "type"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "brand-identity"
+      ],
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "signature.stacking",
+      "name": "Stacking panels",
+      "summary": "Sticky colour panels stack as chapters.",
+      "tags": [
+        "sticky",
+        "chapters"
+      ],
+      "fits": [
+        "event",
+        "brand-identity"
+      ],
+      "conflicts": [
+        {
+          "id": "frame.stack",
+          "why": "the frame already is the stack; pick a different moment"
+        }
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "signature.spatial-field",
+      "name": "Spatial field",
+      "summary": "Drag or pan a field of cut-out objects.",
+      "tags": [
+        "drag",
+        "collection"
+      ],
+      "fits": [
+        "fashion-beauty",
+        "ecommerce-d2c",
+        "portfolio"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "signature.heavy-metaphor",
+      "name": "Literal metaphor, few heavy objects",
+      "summary": "Five heavy objects act out the product's promise (drop, settle into lanes, one is held).",
+      "tags": [
+        "weight",
+        "b2b",
+        "metaphor"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "fintech"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "signature.take-apart",
+      "name": "Take the product apart",
+      "summary": "A lit 3D product turns, explodes into labelled layers and reassembles with weight.",
+      "tags": [
+        "3d",
+        "hardware"
+      ],
+      "fits": [
+        "product-launch",
+        "ecommerce-d2c"
+      ],
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "signature.demo-on-art",
+      "name": "Product demo on art",
+      "summary": "A real app window plays on top of a painting or photograph.",
+      "tags": [
+        "product",
+        "art"
+      ],
+      "fits": [
+        "saas",
+        "mobile-app"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    }
+  ]
+}

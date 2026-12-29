@@ -1,0 +1,140 @@
+{
+  "slot": "banned",
+  "question": "What may never appear? The combiner never picks these, and step 6 (critique) checks the build for each one's tell.",
+  "entries": [
+    {
+      "id": "banned.tilted-tag",
+      "name": "Tilted sticker tag",
+      "summary": "A text label, badge, stamp or chip pasted onto another element at a slight angle (a PASS stamp at -6deg, a rotated 'New!' sticker, a tilted price tag).",
+      "detect": "Any resting rotate() or skew on a label, badge, tag, chip or stamp. Motion may rotate in passing (heading.char-tilt settles to 0); nothing rests tilted.",
+      "tags": [
+        "label",
+        "sticker",
+        "rotate"
+      ],
+      "confidence": "high",
+      "status": "banned"
+    },
+    {
+      "id": "banned.padded-cards",
+      "name": "Border-padded cards everywhere",
+      "summary": "Content boxed into bordered, padded, rounded cards as the default container for every section.",
+      "detect": "More than one section whose content sits in boxes with a border or tinted fill, padding and radius. Use scale, space, rules, colour fields or the frame slot instead; a bordered frame (framed, inset) still needs a reason from the brand.",
+      "tags": [
+        "cards",
+        "border",
+        "layout"
+      ],
+      "confidence": "high",
+      "status": "banned"
+    },
+    {
+      "id": "banned.template-skeleton",
+      "name": "Template skeleton",
+      "summary": "Hero + stat strip + three equal feature cards + glass panels + logo wall + sticky price bar.",
+      "detect": "Three or more of those parts (anti-template.md).",
+      "tags": [
+        "layout",
+        "template"
+      ],
+      "confidence": "high",
+      "status": "banned"
+    },
+    {
+      "id": "banned.slop-tells",
+      "name": "Slop tells",
+      "summary": "Inter + JetBrains Mono + Geist together, teal and gold on dark, dark glass cards with a purple-blue glow, shadcn defaults, floating gradient blobs, an emoji per feature, the same fade-up on every section.",
+      "detect": "Any one of the list.",
+      "tags": [
+        "slop"
+      ],
+      "confidence": "high",
+      "status": "banned"
+    },
+    {
+      "id": "banned.thin-wire-motion",
+      "name": "Thin-line wire motion",
+      "summary": "Dozens of thin lines, wires or particles as the hero motion.",
+      "detect": "A hero moment made of many thin strokes instead of a few heavy objects.",
+      "tags": [
+        "motion",
+        "weight"
+      ],
+      "confidence": "high",
+      "status": "banned"
+    },
+    {
+      "id": "banned.mono-outside-saas",
+      "name": "Coding-terminal font outside SaaS",
+      "summary": "The code-editor look (JetBrains Mono, Fira Code, Geist Mono, SF Mono, Menlo, Consolas, terminal prompts, blinking carets, green-on-black lines) on a non-SaaS site. A designed mono or typewriter face with character is allowed.",
+      "detect": "font-family resolves to a coding font (JetBrains Mono, Fira Code, Geist Mono, SF Mono, Menlo, Consolas, Courier) outside code, logs or kbd in SaaS, or the page shows terminal prompts or a blinking caret as decoration.",
+      "tags": [
+        "type"
+      ],
+      "confidence": "high",
+      "status": "banned"
+    },
+    {
+      "id": "banned.component-hero",
+      "name": "Component-gallery hero",
+      "summary": "Starting a page from a 21st.dev / component-gallery hero (aurora background, gradient blur bg, scroll-expansion hero, SaaS template).",
+      "tags": [
+        "hero",
+        "template"
+      ],
+      "confidence": "high",
+      "status": "banned",
+      "detect": "The hero matches a gallery component's structure: centred headline over aurora or gradient blob, badge pill above, two buttons, logo row."
+    },
+    {
+      "id": "banned.one-screen-splash",
+      "name": "One-screen splash",
+      "summary": "A whole site that is one screen of tiny type, or under two screens of content.",
+      "tags": [
+        "length"
+      ],
+      "confidence": "high",
+      "status": "banned",
+      "detect": "Page height under 2 screens or largest type under 48px on desktop."
+    },
+    {
+      "id": "banned.slop-serif",
+      "name": "Slop serif",
+      "summary": "A high-contrast editorial display serif (Instrument Serif, Playfair Display, DM Serif Display, PP Editorial New, Gloock and look-alikes), especially one italic serif word set inside a sans headline. Thin elegant classy serifs are not banned outright but ranked last (rule 0e, type.classy-serif).",
+      "detect": "Any heading, quote, number or accent whose computed font-family is a display serif, or a serif italic span inside a sans heading.",
+      "tags": [
+        "type",
+        "serif",
+        "italic"
+      ],
+      "confidence": "high",
+      "status": "banned"
+    },
+    {
+      "id": "banned.soft-glow-dots",
+      "name": "Soft glowing dots",
+      "summary": "Blurry, glowing or bokeh dots, stars or particles: halos around stars, soft radial orbs, blurred particle fields, glow sprites, a glowing blurred copy of text.",
+      "detect": "box-shadow or text-shadow glows (0 0 Npx, light colour) on dots, stars, bulbs or moons; filter: blur() or drop-shadow on dots, orbs or particles; radial-gradient dots or blobs with soft stops; canvas/WebGL points with soft textures, additive blending or bloom. Crisp hard-edged stars or dots pass.",
+      "tags": [
+        "dots",
+        "stars",
+        "glow",
+        "particles"
+      ],
+      "confidence": "high",
+      "status": "banned"
+    },
+    {
+      "id": "banned.looping-page",
+      "name": "Looping page",
+      "summary": "A page that wraps back to its start, repeats its sections endlessly or scrolls forever instead of ending on its footer.",
+      "detect": "Scroll to the bottom: the page ends on the footer; over-scroll never returns to the top or duplicates sections. Marquees and drag fields inside a section are fine.",
+      "tags": [
+        "scroll",
+        "structure"
+      ],
+      "confidence": "high",
+      "status": "banned"
+    }
+  ]
+}

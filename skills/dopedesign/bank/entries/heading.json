@@ -1,0 +1,154 @@
+{
+  "slot": "heading",
+  "question": "How does display type arrive? (Never only a fade, general rule 2.)",
+  "entries": [
+    {
+      "id": "heading.line-mask",
+      "name": "Line mask",
+      "summary": "Lines rise from a mask (yPercent 110 to 0), 900-1100ms.",
+      "tags": [
+        "mask",
+        "lines"
+      ],
+      "fits": [
+        "agency-studio",
+        "ai-product",
+        "ecommerce-d2c",
+        "fashion-beauty",
+        "fintech",
+        "mobile-app",
+        "portfolio",
+        "product-launch",
+        "saas"
+      ],
+      "confidence": "high",
+      "status": "active"
+    },
+    {
+      "id": "heading.char-tilt",
+      "name": "Char tilt",
+      "summary": "Chars rise with a slight rotate (6deg) and settle to 0. The tilt is motion only: the resting heading is level.",
+      "tags": [
+        "chars",
+        "playful"
+      ],
+      "fits": [
+        "agency-studio",
+        "brand-identity",
+        "ecommerce-d2c",
+        "event",
+        "food-drink",
+        "game-entertainment",
+        "mobile-app"
+      ],
+      "confidence": "low",
+      "status": "active",
+      "loud": true
+    },
+    {
+      "id": "heading.blur-focus",
+      "name": "Blur to focus",
+      "summary": "Words come from blur(12px) and low opacity into focus; for soft voices.",
+      "tags": [
+        "soft",
+        "blur"
+      ],
+      "fits": [
+        "ai-product",
+        "fashion-beauty",
+        "wellness"
+      ],
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "heading.axis-sweep",
+      "name": "Axis sweep",
+      "summary": "The weight or width axis sweeps across the line as it enters.",
+      "tags": [
+        "variable-font"
+      ],
+      "fits": [
+        "brand-identity",
+        "event",
+        "web3-crypto",
+        "saas"
+      ],
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "heading.wipe",
+      "name": "Wipe",
+      "summary": "A clip-path wipe in the reading direction, sometimes with a colour bar ahead of it.",
+      "tags": [
+        "clip",
+        "colour-bar"
+      ],
+      "fits": [
+        "agency-studio",
+        "editorial",
+        "education-culture",
+        "food-drink",
+        "portfolio",
+        "product-launch",
+        "saas"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "heading.scrub-ink",
+      "name": "Scrub ink",
+      "summary": "Words start pale and darken one by one as you scroll through them (tied to scroll, not time).",
+      "tags": [
+        "scroll",
+        "reading"
+      ],
+      "fits": [
+        "editorial",
+        "education-culture",
+        "fintech",
+        "saas",
+        "wellness"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "heading.scramble",
+      "name": "Scramble",
+      "summary": "Chars resolve from random glyphs; short lines only.",
+      "tags": [
+        "glyph",
+        "computed"
+      ],
+      "fits": [
+        "ai-product",
+        "web3-crypto"
+      ],
+      "confidence": "low",
+      "status": "active",
+      "loud": true
+    },
+    {
+      "id": "heading.set",
+      "name": "Set",
+      "summary": "No entry: headings are simply there, and the headline object or the signature moment does the work.",
+      "tags": [
+        "static"
+      ],
+      "fits": [
+        "editorial",
+        "game-entertainment",
+        "portfolio"
+      ],
+      "requires_any": [
+        "voice.still",
+        "frame.paper"
+      ],
+      "confidence": "low",
+      "status": "active"
+    }
+  ]
+}

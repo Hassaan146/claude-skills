@@ -1,0 +1,175 @@
+{
+  "slot": "frame",
+  "question": "How does the page sit in the viewport?",
+  "entries": [
+    {
+      "id": "frame.open",
+      "name": "Open",
+      "summary": "Edge to edge on one ground; sections are separated by scale and space, never by boxes.",
+      "tags": [
+        "edge-to-edge",
+        "borderless",
+        "calm"
+      ],
+      "fits": [
+        "agency-studio",
+        "ai-product",
+        "brand-identity",
+        "ecommerce-d2c",
+        "event",
+        "fashion-beauty",
+        "fintech",
+        "food-drink",
+        "game-entertainment",
+        "mobile-app",
+        "portfolio",
+        "product-launch",
+        "saas",
+        "web3-crypto",
+        "wellness"
+      ],
+      "bordered": false,
+      "confidence": "high",
+      "status": "active"
+    },
+    {
+      "id": "frame.fields",
+      "name": "Colour fields",
+      "summary": "Edge to edge, but the ground colour changes per chapter (hard cuts or a scrubbed crossfade). No borders, no radius.",
+      "tags": [
+        "edge-to-edge",
+        "borderless",
+        "colour-per-chapter",
+        "story"
+      ],
+      "fits": [
+        "agency-studio",
+        "ai-product",
+        "ecommerce-d2c",
+        "editorial",
+        "education-culture",
+        "fashion-beauty",
+        "food-drink",
+        "mobile-app",
+        "portfolio",
+        "wellness",
+        "saas"
+      ],
+      "bordered": false,
+      "confidence": "high",
+      "status": "active"
+    },
+    {
+      "id": "frame.paper",
+      "name": "Paper",
+      "summary": "One printed-feeling ground with a strict column grid, hairline rules and real margins: a book or a newspaper, not a card stack.",
+      "tags": [
+        "editorial",
+        "grid",
+        "hairline",
+        "print"
+      ],
+      "fits": [
+        "editorial",
+        "education-culture",
+        "saas"
+      ],
+      "bordered": false,
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "frame.grid",
+      "name": "Visible grid",
+      "summary": "A visible 1px hairline grid structures the whole page; colour fills sit inside cells. The cells are the layout, not padded cards.",
+      "tags": [
+        "data",
+        "hairline",
+        "index",
+        "technical"
+      ],
+      "fits": [
+        "fintech",
+        "saas",
+        "web3-crypto"
+      ],
+      "bordered": false,
+      "conflicts": [
+        {
+          "id": "voice.liquid",
+          "why": "a ruled grid fights slow morphing motion"
+        },
+        {
+          "id": "footer.drawn-scene",
+          "why": "a hand-drawn ending breaks the ruled system"
+        }
+      ],
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "frame.stack",
+      "name": "Stacking panels",
+      "summary": "Full-width colour panels stick and stack over each other as you scroll. No frame round them.",
+      "tags": [
+        "sticky",
+        "chapters",
+        "bold-colour"
+      ],
+      "fits": [
+        "brand-identity",
+        "event",
+        "web3-crypto",
+        "saas"
+      ],
+      "bordered": false,
+      "conflicts": [
+        {
+          "id": "footer.under-reveal",
+          "why": "two sticky reveal tricks in one page read as one trick twice"
+        }
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "frame.framed",
+      "name": "Framed page",
+      "summary": "The viewport is an 8-16px frame and sections are rounded panels on it; the hero can inset on scroll. Bordered: needs a reason from this brand.",
+      "tags": [
+        "bordered",
+        "panels",
+        "objects-on-a-table"
+      ],
+      "fits": [
+        "brand-identity",
+        "ecommerce-d2c",
+        "food-drink",
+        "game-entertainment",
+        "product-launch",
+        "wellness"
+      ],
+      "bordered": true,
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "frame.inset",
+      "name": "Inset scenes",
+      "summary": "Calm grounds with coloured scenes as rounded panels and a visible gap round them. Bordered: needs a reason from this brand. The nav is still picked from the nav slot.",
+      "tags": [
+        "bordered",
+        "panels",
+        "apple",
+        "machined"
+      ],
+      "fits": [
+        "product-launch",
+        "saas"
+      ],
+      "bordered": true,
+      "confidence": "medium",
+      "status": "active"
+    }
+  ]
+}

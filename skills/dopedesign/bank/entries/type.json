@@ -1,0 +1,184 @@
+{
+  "slot": "type",
+  "question": "Which display type route (general rule 14)?",
+  "entries": [
+    {
+      "id": "type.light-serif",
+      "name": "Light tracked display serif",
+      "summary": "Retired by the ban on display serifs (general rule 0c).",
+      "tags": [
+        "serif",
+        "calm"
+      ],
+      "fits": [
+        "editorial",
+        "wellness",
+        "product-launch",
+        "fashion-beauty"
+      ],
+      "confidence": "medium",
+      "status": "retired"
+    },
+    {
+      "id": "type.pixel",
+      "name": "Pixel or dot-matrix",
+      "summary": "A pixel or dot-matrix display face (display only, never body).",
+      "tags": [
+        "pixel",
+        "digital"
+      ],
+      "fits": [
+        "ai-product",
+        "game-entertainment",
+        "web3-crypto",
+        "portfolio"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "type.big-classic",
+      "name": "Big plain classic",
+      "summary": "Retired: a serif at display size falls under the ban on display serifs (general rule 0c).",
+      "tags": [
+        "serif",
+        "scale"
+      ],
+      "fits": [
+        "event",
+        "brand-identity",
+        "editorial"
+      ],
+      "confidence": "low",
+      "status": "retired"
+    },
+    {
+      "id": "type.condensed-caps",
+      "name": "Heavy condensed caps",
+      "summary": "Heavy condensed caps at display size. Demoted by rule 18; use only as a deliberate brand choice.",
+      "tags": [
+        "condensed",
+        "loud"
+      ],
+      "fits": [
+        "fashion-beauty",
+        "event",
+        "game-entertainment"
+      ],
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "type.wide-variable",
+      "name": "Wide variable grotesk",
+      "summary": "A wide variable grotesk whose axes the motion uses.",
+      "tags": [
+        "variable-font",
+        "grotesk"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "brand-identity",
+        "agency-studio"
+      ],
+      "pairs": [
+        "hover.axis",
+        "heading.axis-sweep",
+        "voice.kinetic-type"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "type.big-grotesk",
+      "name": "Big light grotesk",
+      "summary": "A plain grotesk at 96px or more, light or regular weight, tight tracking; the size does the talking.",
+      "tags": [
+        "sans",
+        "scale"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "product-launch",
+        "portfolio",
+        "agency-studio",
+        "fintech",
+        "web3-crypto",
+        "editorial",
+        "wellness",
+        "fashion-beauty",
+        "food-drink"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "type.character-sans",
+      "name": "Sans with character",
+      "summary": "A sans that reads plain but has a face: ink traps, soft or chunky shapes, odd widths, a quirky single letter. Not classy, not neutral.",
+      "tags": [
+        "sans",
+        "character",
+        "plain"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "product-launch",
+        "portfolio",
+        "agency-studio",
+        "food-drink",
+        "game-entertainment",
+        "mobile-app",
+        "ecommerce-d2c",
+        "education-culture",
+        "event",
+        "wellness",
+        "fashion-beauty"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "type.classy-serif",
+      "name": "Thin elegant serif (classy brands only, last)",
+      "summary": "A thin, high-contrast elegant serif (Cormorant-style, italic old-style numerals). The worst type route: only when the brand itself must read classy, after a classy sans failed (rule 0e).",
+      "classy": true,
+      "tags": [
+        "serif",
+        "classy",
+        "thin"
+      ],
+      "fits": [
+        "fashion-beauty",
+        "food-drink",
+        "brand-identity"
+      ],
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "type.tight-grotesk",
+      "name": "Huge, tight character grotesk",
+      "summary": "One heavy grotesk with character (KH Teka is a good example), set very large with tight tracking, carrying the hero without a picture behind it.",
+      "how": "KH Teka 500 at 288px, letter-spacing about -7% (-20px), line-height ~0.9; the same face in small sizes for UI. Alternatives in that spirit: Aeonik, Neue Montreal, Satoshi Variable, ABC Diatype. Never a thin classy serif.",
+      "tags": [
+        "type",
+        "grotesk",
+        "display"
+      ],
+      "fits": [
+        "agency-studio",
+        "portfolio",
+        "saas",
+        "brand-identity",
+        "event",
+        "fashion-beauty"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    }
+  ]
+}

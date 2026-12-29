@@ -1,0 +1,140 @@
+{
+  "slot": "loader",
+  "question": "First-visit intro (none, counter, logo fill)",
+  "entries": [
+    {
+      "id": "loader.logo-morph",
+      "name": "Logo morph intro",
+      "summary": "A simple shape morphs into the logo (circle to cloud), then hands off into the hero. Under 1.6s, never a blank wait.",
+      "tags": [
+        "intro",
+        "logo",
+        "morph"
+      ],
+      "fits": [
+        "agency-studio",
+        "brand-identity",
+        "portfolio"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "loader.word-cycle",
+      "name": "Headline word cycle",
+      "summary": "The hero headline's key words cycle with a blur swap (prototypes, stories, products) as the intro, then rest.",
+      "tags": [
+        "intro",
+        "headline",
+        "blur"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "saas",
+        "ai-product"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "loader.letter-drop",
+      "name": "Wordmark letter drop",
+      "summary": "The wordmark's letters drop onto a hairline one by one, then the page opens.",
+      "tags": [
+        "intro",
+        "wordmark"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "event"
+      ],
+      "confidence": "provisional",
+      "status": "candidate",
+      "loud": true
+    },
+    {
+      "id": "loader.name-build",
+      "name": "The name builds, the ground turns",
+      "summary": "On first visit the name assembles letter by letter at full width while the background moves through two or three brand colours; the last colour is the page's ground and the work slides up under the name.",
+      "how": "Giant bold grotesk, letters rise from a mask with ~40-60ms stagger (power3.out, 700ms each), the ground crossfades cream to brown to pink over ~1.8s, then the name shrinks into the header (FLIP, 800ms power3.inOut). Total under 2.5s; skipped on return visits (sessionStorage).",
+      "tags": [
+        "intro",
+        "wordmark",
+        "colour"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "brand-identity",
+        "fashion-beauty",
+        "event"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "loader.mark-made",
+      "name": "The mark is drawn in front of you",
+      "summary": "The intro shows the logo being made in a design tool: anchor points appear, a cursor drags handles, the path fills, then the mark settles into the corner and the page starts.",
+      "how": "SVG path with visible anchor dots and handle lines animated by GSAP (points in 30ms stagger, handles swing 400ms back.out(1.4)), a fake cursor eases between points, fill wipes in 300ms, then the mark FLIPs to the nav. Under 2s. Pairs with hero.mark-being-made when the hero continues the edit.",
+      "tags": [
+        "intro",
+        "logo",
+        "tool"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "brand-identity",
+        "saas"
+      ],
+      "pairs": [
+        "hero.mark-being-made"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "loader.film-cut",
+      "name": "Fast-cut film under a small mark",
+      "summary": "The first seconds are a quick montage of the product's world, cut every few hundred milliseconds, under a small centred wordmark; the cuts slow down and land on the hero shot.",
+      "how": "One muted inline video (cuts at ~200-700ms, warm grade, shallow focus), the wordmark small and white in the centre throughout, cuts lengthen toward the end (an ease-out in edit rhythm), then the hero copy rises. Under 3 MB, poster frame first.",
+      "tags": [
+        "intro",
+        "video",
+        "montage"
+      ],
+      "fits": [
+        "fashion-beauty",
+        "food-drink",
+        "event",
+        "ecommerce-d2c",
+        "game-entertainment"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "loader.line-handover",
+      "name": "A line, then a colour handover",
+      "summary": "A single short line of brand copy sits on a coloured screen; small rules draw in beside it, then the colour slides away and hands over to the page.",
+      "how": "Preloader with one line of copy, three rules scale in (567ms sine.inOut, 46ms stagger), background colour tweens 0.68s power2.out, then the preloader collapses and the grid starts its drift.",
+      "tags": [
+        "intro",
+        "copy",
+        "colour"
+      ],
+      "fits": [
+        "fashion-beauty",
+        "editorial",
+        "ecommerce-d2c",
+        "wellness",
+        "food-drink"
+      ],
+      "confidence": "provisional",
+      "status": "candidate"
+    }
+  ]
+}

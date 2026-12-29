@@ -1,0 +1,159 @@
+{
+  "slot": "hover",
+  "question": "What small move does every link and button make? (Plus a press state, always.)",
+  "entries": [
+    {
+      "id": "hover.roll",
+      "name": "Roll",
+      "summary": "Label chars roll up to a duplicate line in a mask (12-18ms stagger, 400-500ms).",
+      "tags": [
+        "text",
+        "mask"
+      ],
+      "fits": [
+        "agency-studio",
+        "ai-product",
+        "brand-identity",
+        "ecommerce-d2c",
+        "event",
+        "fashion-beauty",
+        "fintech",
+        "portfolio",
+        "product-launch",
+        "saas",
+        "web3-crypto"
+      ],
+      "confidence": "high",
+      "status": "active",
+      "how": "Letters lift and return in a wave, ~800ms per letter, 19-20ms stagger, transform transitions 600ms cubic-bezier(0.22,1,0.36,1)."
+    },
+    {
+      "id": "hover.fill",
+      "name": "Fill",
+      "summary": "The background fills from the side the cursor came in (clip-path circle or inset), 500-750ms.",
+      "tags": [
+        "colour",
+        "directional"
+      ],
+      "fits": [
+        "agency-studio",
+        "ai-product",
+        "ecommerce-d2c",
+        "event",
+        "fintech",
+        "food-drink",
+        "mobile-app",
+        "product-launch",
+        "saas"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "hover.underline-draw",
+      "name": "Underline draw",
+      "summary": "A rule draws in from the left on enter and leaves to the right on exit.",
+      "tags": [
+        "line",
+        "editorial"
+      ],
+      "fits": [
+        "editorial",
+        "education-culture",
+        "fashion-beauty",
+        "portfolio",
+        "wellness",
+        "saas"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "hover.axis",
+      "name": "Axis",
+      "summary": "A variable font axis shifts (wght 400 to 700 or wdth 100 to 125), 250-400ms.",
+      "tags": [
+        "variable-font",
+        "type"
+      ],
+      "fits": [
+        "brand-identity",
+        "web3-crypto",
+        "saas"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "hover.scramble",
+      "name": "Scramble",
+      "summary": "Letters cycle through glyphs and resolve, 300-500ms.",
+      "tags": [
+        "glyph",
+        "computed"
+      ],
+      "fits": [
+        "ai-product",
+        "web3-crypto"
+      ],
+      "confidence": "low",
+      "status": "active",
+      "loud": true
+    },
+    {
+      "id": "hover.swap",
+      "name": "Swap",
+      "summary": "The label swaps to a second word, or an arrow slides through (Shop to Shop →).",
+      "tags": [
+        "text",
+        "arrow"
+      ],
+      "fits": [
+        "agency-studio",
+        "brand-identity",
+        "education-culture",
+        "fashion-beauty",
+        "food-drink",
+        "game-entertainment",
+        "portfolio",
+        "saas"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "hover.nudge",
+      "name": "Nudge",
+      "summary": "The whole control springs 2-4px toward the pointer (magnetic) and presses on click.",
+      "tags": [
+        "magnetic",
+        "spring",
+        "tactile"
+      ],
+      "fits": [
+        "ecommerce-d2c",
+        "food-drink",
+        "game-entertainment",
+        "mobile-app",
+        "saas"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "hover.wash",
+      "name": "Wash",
+      "summary": "Colour or italic changes instantly on a small element; for still and editorial voices.",
+      "tags": [
+        "quiet",
+        "colour"
+      ],
+      "fits": [
+        "editorial",
+        "wellness"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    }
+  ]
+}

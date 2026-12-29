@@ -1,0 +1,297 @@
+{
+  "slot": "voice",
+  "question": "How does everything on this site move (eases, durations, staggers, overshoot)?",
+  "entries": [
+    {
+      "id": "voice.snap",
+      "name": "Snap",
+      "summary": "Quick, precise, confident; nothing lingers.",
+      "how": "Eases (0.32,0.72,0,1) and power3.out; 180-450ms; stagger 20-40ms.",
+      "tags": [
+        "fast",
+        "precise"
+      ],
+      "fits": [
+        "ai-product",
+        "ecommerce-d2c",
+        "event",
+        "fintech",
+        "mobile-app",
+        "saas",
+        "web3-crypto"
+      ],
+      "ease_family": "power-out",
+      "conflicts": [
+        {
+          "id": "footer.drawn-scene",
+          "why": "slow self-drawing strokes break a snappy voice"
+        }
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "voice.measured",
+      "name": "Measured",
+      "summary": "Calm and exact: short opacity + 8-16px moves, no overshoot, nothing loops. Motion only where it explains something.",
+      "how": "Eases cubic-bezier(0.25,1,0.5,1) (quart out) and power2.out; 240-520ms; stagger 30-50ms; distance 8-16px; no scale over 1.02; hover 150-200ms.",
+      "tags": [
+        "calm",
+        "professional",
+        "restrained"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "ai-product",
+        "education-culture"
+      ],
+      "ease_family": "power-out",
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "voice.settle",
+      "name": "Settle",
+      "summary": "Native-app feel: critically damped springs, things slide into their real place and stop dead. Zero bounce.",
+      "how": "Springs with damping ratio 1 (CSS linear() from a damped spring, or GSAP 'expo.out' at 450-650ms); UI state changes animate layout (FLIP), not decoration; press scale .97.",
+      "tags": [
+        "calm",
+        "professional",
+        "app",
+        "flip"
+      ],
+      "fits": [
+        "saas",
+        "mobile-app",
+        "fintech",
+        "ai-product"
+      ],
+      "ease_family": "spring-damped",
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "voice.glide",
+      "name": "Glide",
+      "summary": "Long smooth arrivals and a soft landing; the Lenis feel.",
+      "how": "Expo out (0.16,1,0.3,1); 800-1200ms; stagger 60-90ms.",
+      "tags": [
+        "smooth",
+        "long"
+      ],
+      "fits": [
+        "agency-studio",
+        "ai-product",
+        "education-culture",
+        "fashion-beauty",
+        "portfolio",
+        "product-launch",
+        "wellness",
+        "saas"
+      ],
+      "ease_family": "expo-out",
+      "confidence": "high",
+      "status": "active"
+    },
+    {
+      "id": "voice.liquid",
+      "name": "Liquid",
+      "summary": "Slow and breathing; things morph rather than move.",
+      "how": "sine.inOut, (0.45,0,0.55,1); 1.2-2s; long loops; little stagger.",
+      "tags": [
+        "slow",
+        "morph",
+        "soft"
+      ],
+      "fits": [
+        "fashion-beauty",
+        "wellness"
+      ],
+      "ease_family": "sine-inout",
+      "conflicts": [
+        {
+          "id": "hover.scramble",
+          "why": "glyph noise breaks a breathing voice"
+        },
+        {
+          "id": "heading.scramble",
+          "why": "glyph noise breaks a breathing voice"
+        },
+        {
+          "id": "heading.char-tilt",
+          "why": "playful bounce reads wrong in a slow voice"
+        },
+        {
+          "id": "footer.toy-pile",
+          "why": "thrown physics objects fight slow morphs"
+        }
+      ],
+      "loud": true,
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "voice.mechanical",
+      "name": "Mechanical",
+      "summary": "Stepped and exact, like gears or a flip clock; holds, then moves.",
+      "how": "steps(n), power4.inOut, hard stops; 300-600ms moves with 200-800ms holds.",
+      "tags": [
+        "stepped",
+        "exact",
+        "hardware"
+      ],
+      "fits": [
+        "fintech",
+        "game-entertainment",
+        "product-launch",
+        "saas"
+      ],
+      "ease_family": "steps",
+      "pairs": [
+        "frame.grid",
+        "hover.axis"
+      ],
+      "conflicts": [
+        {
+          "id": "heading.blur-focus",
+          "why": "soft blur reads wrong in a machined voice"
+        },
+        {
+          "id": "heading.char-tilt",
+          "why": "playful tilt reads wrong in a machined voice"
+        }
+      ],
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "voice.physical",
+      "name": "Physical",
+      "summary": "Weight, anticipation, overshoot and settle; things are dropped and thrown.",
+      "how": "back.out(1.2-1.7), springs, inertia; 600ms-1.8s by mass.",
+      "tags": [
+        "weight",
+        "overshoot",
+        "tactile"
+      ],
+      "fits": [
+        "brand-identity",
+        "ecommerce-d2c",
+        "food-drink",
+        "game-entertainment",
+        "mobile-app"
+      ],
+      "ease_family": "back-spring",
+      "pairs": [
+        "footer.toy-pile",
+        "footer.burst",
+        "hover.nudge"
+      ],
+      "loud": true,
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "voice.kinetic-type",
+      "name": "Kinetic type",
+      "summary": "Letters are the actors: axes sweep, words swap, lines shear. Images stay still.",
+      "how": "power2.inOut, expo.out; 400-900ms; per char 12-25ms.",
+      "tags": [
+        "type",
+        "variable-font"
+      ],
+      "fits": [
+        "agency-studio",
+        "brand-identity",
+        "editorial",
+        "event",
+        "portfolio",
+        "web3-crypto"
+      ],
+      "ease_family": "power-inout",
+      "pairs": [
+        "hover.axis",
+        "heading.axis-sweep"
+      ],
+      "loud": true,
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "voice.hand-drawn",
+      "name": "Hand-drawn",
+      "summary": "Wobble, boil (2-3 frame jitter) and strokes that write themselves; imperfect on purpose.",
+      "how": "steps(3) boil at 8-12fps, power1.inOut; 1-2.5s draws.",
+      "tags": [
+        "drawn",
+        "warm",
+        "illustration"
+      ],
+      "fits": [
+        "education-culture",
+        "food-drink"
+      ],
+      "ease_family": "steps",
+      "pairs": [
+        "footer.drawn-scene",
+        "hover.underline-draw"
+      ],
+      "loud": true,
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "voice.still",
+      "name": "Still",
+      "summary": "Almost no motion: hovers and one moment only. Contrast, type and colour carry the page.",
+      "how": "power2.out; 150-300ms.",
+      "tags": [
+        "quiet",
+        "static",
+        "luxury"
+      ],
+      "fits": [
+        "editorial",
+        "game-entertainment",
+        "portfolio",
+        "product-launch",
+        "saas"
+      ],
+      "ease_family": "power-out",
+      "pairs": [
+        "footer.colophon",
+        "hover.wash",
+        "heading.set"
+      ],
+      "conflicts": [
+        {
+          "id": "footer.toy-pile",
+          "why": "a physics finale is not still"
+        },
+        {
+          "id": "footer.burst",
+          "why": "a burst finale is not still"
+        },
+        {
+          "id": "footer.overscroll",
+          "why": "a scrubbed overscroll is not still"
+        },
+        {
+          "id": "hover.scramble",
+          "why": "glyph noise is not still"
+        },
+        {
+          "id": "heading.scramble",
+          "why": "glyph noise is not still"
+        },
+        {
+          "id": "heading.char-tilt",
+          "why": "playful char motion is not still"
+        }
+      ],
+      "confidence": "medium",
+      "status": "active"
+    }
+  ]
+}

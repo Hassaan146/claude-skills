@@ -1,0 +1,194 @@
+{
+  "slot": "move",
+  "question": "Which one or two design moves from the general.md menu does this site make? (Framed page, sticky stacking, static-and-well-built, notification corner and cursor-with-a-job live in the frame, voice and pattern slots.)",
+  "entries": [
+    {
+      "id": "move.collection-world",
+      "name": "Collection as a world",
+      "summary": "A range you move through: numbered index of sub-pages, pannable field, names over video, wheel filmstrip.",
+      "tags": [
+        "collection",
+        "navigation"
+      ],
+      "fits": [
+        "ecommerce-d2c",
+        "fashion-beauty",
+        "portfolio",
+        "agency-studio"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "move.big-text-low-load",
+      "name": "Big text, low load",
+      "summary": "Few words per screen at huge size, one idea at a time.",
+      "tags": [
+        "type",
+        "pace"
+      ],
+      "fits": [
+        "saas",
+        "web3-crypto",
+        "fintech",
+        "ai-product"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "move.headline-object",
+      "name": "Live object in the headline",
+      "summary": "A word or glyph that moves or swaps inside the h1.",
+      "tags": [
+        "headline",
+        "live"
+      ],
+      "fits": [
+        "ai-product",
+        "mobile-app",
+        "brand-identity"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "move.hand-made",
+      "name": "Hand-made detail",
+      "summary": "Custom SVG drawings, characters, drawn underlines, a bookish touch.",
+      "tags": [
+        "drawn",
+        "warm"
+      ],
+      "fits": [
+        "food-drink",
+        "education-culture",
+        "ecommerce-d2c"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "move.toy-characters",
+      "name": "Toy-like characters and objects",
+      "summary": "Warm mascots, chunky tactile icons, toy towns.",
+      "tags": [
+        "mascot",
+        "playful"
+      ],
+      "fits": [
+        "food-drink",
+        "mobile-app",
+        "education-culture",
+        "game-entertainment"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "move.texture",
+      "name": "Texture on big surfaces",
+      "summary": "Grain, mesh or halftone on display type and fields (grain alone loses).",
+      "tags": [
+        "texture"
+      ],
+      "fits": [
+        "brand-identity",
+        "editorial",
+        "agency-studio"
+      ],
+      "confidence": "low",
+      "status": "active"
+    },
+    {
+      "id": "move.studio-photo",
+      "name": "Studio-lit photography",
+      "summary": "High-contrast objects, B&W fashion, cut-outs.",
+      "tags": [
+        "photo"
+      ],
+      "fits": [
+        "product-launch",
+        "fashion-beauty",
+        "ecommerce-d2c"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "move.colour-per-item",
+      "name": "Colour per item",
+      "summary": "The page or tile recolours per book, product or project.",
+      "tags": [
+        "colour-per-item"
+      ],
+      "fits": [
+        "editorial",
+        "portfolio",
+        "ecommerce-d2c"
+      ],
+      "confidence": "high",
+      "status": "active"
+    },
+    {
+      "id": "move.symbols-in-text",
+      "name": "Symbols and logos inside text",
+      "summary": "Small shapes, glyphs, app icons or client logos set inside display words and sentences (in a letter, between words, in pill chips); a registered mark on the wordmark.",
+      "how": "Inline SVG or img at cap height, vertically centred, brand colours; swap or wobble on hover, never tilted at rest (rule 0b).",
+      "tags": [
+        "type",
+        "symbols",
+        "logos"
+      ],
+      "fits": [
+        "agency-studio",
+        "portfolio",
+        "brand-identity",
+        "saas",
+        "ai-product",
+        "mobile-app",
+        "web3-crypto",
+        "product-launch"
+      ],
+      "confidence": "high",
+      "status": "active"
+    },
+    {
+      "id": "move.design-tool-hero",
+      "name": "The act of making as the hero",
+      "summary": "The hero shows the brand's own mark being made: vector handles, a cursor, a selection box editing the logo or headline live, or a design-tool dock on the page.",
+      "tags": [
+        "hero",
+        "design-tool",
+        "cursor"
+      ],
+      "fits": [
+        "agency-studio",
+        "portfolio",
+        "saas",
+        "brand-identity"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "move.one-character-story",
+      "name": "One character, whole scroll",
+      "summary": "A single drawn character walks a line through the whole page; each chapter changes the ground colour and the two-line headline while the character keeps going.",
+      "how": "Scrubbed scroll (GSAP ScrollTrigger), character on a fixed horizon, ground colour crossfades per chapter, chapter label in small tracked caps plus a chapter index bar.",
+      "tags": [
+        "scroll",
+        "story",
+        "illustration"
+      ],
+      "fits": [
+        "portfolio",
+        "education-culture",
+        "editorial",
+        "brand-identity"
+      ],
+      "confidence": "provisional",
+      "status": "candidate"
+    }
+  ]
+}

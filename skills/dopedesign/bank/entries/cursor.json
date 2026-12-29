@@ -1,0 +1,107 @@
+{
+  "slot": "cursor",
+  "question": "What does the cursor do?",
+  "entries": [
+    {
+      "id": "cursor.native",
+      "name": "Native cursor",
+      "summary": "The system cursor; the pointer's job is done by hover states and one reactive element instead.",
+      "how": "No custom cursor. Required for SaaS dashboards, shops and anything with forms.",
+      "tags": [
+        "cursor"
+      ],
+      "fits": [
+        "saas",
+        "fintech",
+        "ecommerce-d2c",
+        "editorial",
+        "education-culture",
+        "wellness",
+        "mobile-app",
+        "food-drink",
+        "ai-product"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "cursor.dot-lag",
+      "name": "Lagging dot",
+      "summary": "A small solid dot follows the pointer a beat behind and inverts what it passes over; it grows into a ring over links.",
+      "how": "12px dot, `mix-blend-mode: difference`, lerp ~0.15 per frame (~150ms lag); scales to 40-60px over links (300ms, expo.out). Hard edge, no glow (rule 0d). Hidden on touch.",
+      "tags": [
+        "cursor",
+        "follower"
+      ],
+      "fits": [
+        "agency-studio",
+        "portfolio",
+        "brand-identity",
+        "fashion-beauty",
+        "event"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "cursor.label",
+      "name": "Cursor with a word",
+      "summary": "Over media the cursor becomes a short word (View, Play, Soon, Drag) or a small sticker icon that tells you what a click will do.",
+      "how": "A 'Soon' or 'Visit' cursor, or a 'View' label in difference blend. Label pill 32-40px, appears with scale 0.6 to 1 over 250ms, follows at lerp 0.2.",
+      "tags": [
+        "cursor",
+        "label"
+      ],
+      "fits": [
+        "portfolio",
+        "agency-studio",
+        "fashion-beauty",
+        "ecommerce-d2c",
+        "event"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "cursor.hold-ring",
+      "name": "Hold to act",
+      "summary": "The cursor is a ring with a word ('HOLD'); pressing and holding fills it, and when it closes the action happens (open the collection, add to cart, next chapter).",
+      "how": "Ring follows the pointer; on mousedown a stroke-dashoffset fill over 900-1200ms (linear), release before full rewinds (300ms); on completion a page transition. Touch: long-press.",
+      "tags": [
+        "cursor",
+        "hold",
+        "commit"
+      ],
+      "fits": [
+        "fashion-beauty",
+        "ecommerce-d2c",
+        "event",
+        "game-entertainment"
+      ],
+      "pairs": [
+        "pattern.hold-to-act"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    },
+    {
+      "id": "cursor.trail",
+      "name": "Pointer trail on a canvas",
+      "summary": "A full-screen transparent canvas above the page draws a short trail or reveals a second image where the pointer has been, fading in under a second.",
+      "how": "A fixed full-screen canvas with pointer-events none sits over the page. Draw the last 12-20 pointer points as a stroke or as a mask revealing a second layer; decay over 600-900ms. Hard-edged (rule 0d); off on touch and reduced motion.",
+      "tags": [
+        "cursor",
+        "canvas",
+        "trail"
+      ],
+      "fits": [
+        "agency-studio",
+        "portfolio",
+        "event",
+        "brand-identity"
+      ],
+      "confidence": "provisional",
+      "status": "candidate"
+    }
+  ]
+}

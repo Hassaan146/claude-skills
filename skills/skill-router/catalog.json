@@ -1,8 +1,9 @@
 {
  "frontend": {
   "about": "Frontend, UI/UX, any page, app screen or component",
-  "match": "front.?end|ui\\b|ux\\b|landing|web ?(page|site|app)|website|dashboard|component|redesign|css|tailwind|react|next\\.?js|layout|animat|screen|portfolio",
+  "match": "front.?end|ui\\b|ux\\b|landing|web ?(page|site|app)|website|dashboard|component|redesign|css|tailwind|react|next\\.?js|layout|animat|screen|portfolio|(github )?profile|readme|looks? (better|good|nice|dope|great)|beautiful|\\bdesign (a|an|my|the)\\b",
   "lead": [
+   "dopedesign",
    "ui-ux-pro-max",
    "frontend-design",
    "distinctive-frontend",
@@ -500,7 +501,7 @@
  },
  "files": {
   "about": "Organize files and folders, downloads, video",
-  "match": "folder|files?\\b|organi[sz]e|download|duplicate|youtube|video|transcript",
+  "match": "\\bfolder|\\bfiles?\\b|organi[sz]e|download|duplicate|youtube|video|transcript",
   "lead": [
    "file-organizer",
    "youtube-full"

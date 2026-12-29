@@ -1,0 +1,35 @@
+{
+  "core": {
+    "note": "The combiner picks exactly one entry for each, and they make the Choices line.",
+    "slots": ["frame", "footer", "voice", "hover", "heading"]
+  },
+  "site": {
+    "note": "One each per site, written on the Choices line after the core five. Never the same as the previous site's (built or rejected); recent use pushes an entry down. Entries marked rare (the floating pill) come up at a fifth of the weight; entries marked opt_in apple only with --apple.",
+    "slots": {
+      "nav": "How navigation sits and moves (plain top bar, corner labels, side rail, menu sheet, in-hero, dock, glossy bar, floating pill)",
+      "palette": "The colour set: ground, ink, muted, one accent, and where the accent may go",
+      "layout": "The page structure: how the first screen is composed and how the body runs"
+    }
+  },
+  "suggest": {
+    "note": "The combiner proposes these; the direction may override them with a reason.",
+    "slots": { "signature": 1, "pattern": 2, "move": 1, "type": 1 }
+  },
+  "open": {
+    "note": "The combiner suggests one entry from each open slot that has two or more active entries.",
+    "slots": {
+      "hero": "How the first screen is composed (headline over object, split, full-bleed video, index-as-hero...)",
+      "colour": "The colour rule (one accent, colour per item, two-tone, duotone photo); the palette pick sets the actual hex values",
+      "cursor": "What the cursor does (native, label follower, ring with a job)",
+      "transition": "How page changes move (none, heading lift + wipe, shared-element morph)",
+      "loader": "First-visit intro (none, counter, logo fill)",
+      "imagery": "Image treatment (studio-lit, cut-outs, drawn, duotone, product UI)",
+      "scroll": "How scrolling feels and what rides on it (glide, native, pinned chapters, progress marker)"
+    }
+  },
+  "calm_genres": {
+    "note": "Genres that get professional, restrained motion: entries marked loud are never picked for them unless --wild.",
+    "list": ["saas"]
+  },
+  "banned": { "note": "Never picked. Checked at critique time.", "slot": "banned" }
+}

@@ -1,0 +1,104 @@
+{
+  "slot": "imagery",
+  "question": "How are pictures made and treated?",
+  "entries": [
+    {
+      "id": "imagery.studio-lit",
+      "name": "Studio-lit product",
+      "summary": "Real products photographed with studio light on a calm ground: high contrast, real shadows, nothing staged as lifestyle.",
+      "how": "Shoot or source real photos; image sequences for turns.",
+      "tags": [
+        "imagery",
+        "photo",
+        "product"
+      ],
+      "fits": [
+        "product-launch",
+        "ecommerce-d2c",
+        "wellness",
+        "game-entertainment",
+        "fashion-beauty"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "imagery.product-ui",
+      "name": "The real product UI",
+      "summary": "The product's own interface, rebuilt in HTML or recorded, shown working, as the main picture.",
+      "how": "Rebuild in HTML when a cursor will drive it; record when it is dense.",
+      "tags": [
+        "imagery",
+        "ui",
+        "product"
+      ],
+      "fits": [
+        "saas",
+        "ai-product",
+        "fintech",
+        "mobile-app"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "imagery.hand-drawn",
+      "name": "Hand-made drawing",
+      "summary": "Custom drawings and characters made for the brand, that move: they draw themselves in, wave, walk.",
+      "how": "SVG with stroke draw-in, Lottie for loops.",
+      "tags": [
+        "imagery",
+        "illustration"
+      ],
+      "fits": [
+        "food-drink",
+        "education-culture",
+        "editorial",
+        "ecommerce-d2c",
+        "portfolio"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "imagery.film",
+      "name": "Full-bleed film",
+      "summary": "Real footage of the work or the world, full-bleed and looping, carrying the screen.",
+      "how": "Muted, inline, posters, paused off screen, under 3 MB per loop.",
+      "tags": [
+        "imagery",
+        "video"
+      ],
+      "fits": [
+        "portfolio",
+        "fashion-beauty",
+        "agency-studio",
+        "event",
+        "saas",
+        "food-drink"
+      ],
+      "confidence": "medium",
+      "status": "active"
+    },
+    {
+      "id": "imagery.chrome-material",
+      "name": "Chrome and material type",
+      "summary": "Letters or marks rendered as a real material (chrome, glass, metal), lit and reflecting, as the main image.",
+      "how": "A chrome wordmark (WebGL canvases plus SVG displacement) or one metal label. One object only; never as decoration around other content.",
+      "tags": [
+        "imagery",
+        "3d",
+        "type",
+        "material"
+      ],
+      "fits": [
+        "agency-studio",
+        "brand-identity",
+        "portfolio",
+        "event"
+      ],
+      "confidence": "provisional",
+      "status": "active"
+    }
+  ]
+}

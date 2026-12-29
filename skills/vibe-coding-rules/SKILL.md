@@ -1,25 +1,10 @@
 ---
 name: vibe-coding-rules
-version: "2.0.0"
-description: >
-  31-area production-readiness standard for AI-generated apps, APIs, backends,
-  agents, and MCP servers. Part 1 — Security (1–18): secrets+rotation, rate
-  limiting, input validation, auth+RBAC/IDOR, SQL, CORS, headers, uploads, error
-  handling, dependencies+supply-chain, XSS, deploy gate, AI/LLM risks (direct +
-  indirect prompt injection, tool-use authz, PII redaction, cost attacks), SSRF,
-  CSRF, webhook/inbound security, logging+PII, secret scanning. Part 2 —
-  Engineering & Product (19–31): architecture, scalability+caching, cost,
-  testing, data integrity+idempotency, UX/accessibility (WCAG 2.2 AA),
-  maintainability, legal/privacy, ops readiness+observability, AI reliability,
-  CI/CD gates, threat modeling, resilience, safe rollout. Part 3 — Architecture,
-  Modularity & Documentation per app type.
-triggers:
-  - user asks to review code for security or quality
-  - user asks "is this safe to ship" or "production ready"
-  - user wants a pre-deploy checklist
-  - user is building an app/API/SaaS with AI help
-  - user is building an agent, MCP server, scraper, or anything that fetches URLs
-  - user mentions vibe coding, code audit, security review, or technical debt
+description: "31-area production-readiness checklist for AI-generated apps, APIs, backends, agents, and MCP servers. Covers security (secrets, auth, injection, uploads, SSRF, CSRF, prompt injection, PII), engineering (architecture, testing, cost, resilience, CI/CD, accessibility, safe rollout), and the right architecture per app type. Use when building or reviewing an app, API, SaaS, agent, scraper, or MCP server with AI help, when asked \"is this safe to ship\" or \"is this production ready\", for a pre-deploy check, or when the user mentions vibe coding, a code audit, a security review, or technical debt."
+license: MIT
+metadata:
+  author: Muhammad Hassaan ul Mustafa
+  version: "2.1.0"
 ---
 
 <!--
@@ -144,8 +129,8 @@ Security and the engineering checklist tell you *what not to ship*. This part te
 ## Reference files
 
 - `references/full-checklist.md` — the complete 31-area guide with rule bullets, code examples, and drop-in prompts. Load this whenever you need specifics beyond the summary tables above.
-- `CHANGELOG.md` — version history (v2.0.0 diff + rationale).
+- Version history: `CHANGELOG.md` at the root of the [AI App Survival Kit](https://github.com/Hassaan146/ai-app-survival-kit) repository.
 
 ---
 
-Original security checklist (areas 1–13) by [@tahajaffriii](https://github.com/tahajaffriii). v2.0 production-readiness expansion: security areas 14–18, engineering areas 28/30/31, depth on 1/4/10/13, and the `references/full-checklist.md` reference.
+Created by **Muhammad Hassaan ul Mustafa** (FAST-NUCES). Original security checklist (areas 1–13) by [@tahajaffriii](https://github.com/tahajaffriii). v2.0 production-readiness expansion: security areas 14–18, engineering areas 28/30/31, depth on 1/4/10/13, and the `references/full-checklist.md` reference.
