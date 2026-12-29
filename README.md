@@ -4,7 +4,7 @@
 
 [![Validate skills](https://github.com/Hassaan146/claude-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/Hassaan146/claude-skills/actions/workflows/validate.yml)
 
-A skill is a folder of instructions that teaches Claude one job, such as reviewing code or designing a landing page. This is my collection, sorted by job. Some are mine. Most are by other people, and each one links back to its source.
+A skill is a folder of instructions that teaches Claude one job, such as reviewing code or designing a landing page. This is my collection, sorted by job. Some are mine. Most are by other people. The catalog links each one to its source where I know it.
 
 ## Install a bundle
 
